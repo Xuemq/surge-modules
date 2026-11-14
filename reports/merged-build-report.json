@@ -7,23 +7,23 @@
     "blackmatrix7": "66a8282facc2c339363bdf924b0a65eeaf11b57acf4b5839538044303a2d388d",
     "moyu": "9a3443554fe38d94c1b65d648c89f408c87574c674d4a7f4550c758d5d75639b"
   },
-  "policy_sha256": "27fa622a58ef707675fe4bf458453d3865f555f6e6af2080630d47befbb9d5b7",
+  "policy_sha256": "3fcdbfef78f8bc79df281de38cbda3037d3227d0bb1261248ed4cdeacb35e259",
   "reviewed_assembly_sha256": "09e43a2d2a03679480b2a37d75abd1f64e921827e20cea9947130145a62e45d1",
-  "output_sha256": "bb1713a51641d15710809b371ad1266b8ecf41bfd0a4f30c11250ebe5d12a9bd",
-  "bytes": 338972,
-  "active_entries_sha256": "c3559e0fc8ff17bc8a01271d803a9d0a20c3b4d5bdeb41fcc4cb5e6f9de994bb",
+  "output_sha256": "0a1d4ea3980fee094dabd2c5cb8c1a439b64332db4853334df85fb76a97305be",
+  "bytes": 339214,
+  "active_entries_sha256": "8c51bc4d9bc500a36ce5b43e79accdea0a8c58349ff2576bc7806963c4d86be8",
   "counts": {
     "General": 1,
     "Rule": 2046,
     "Header Rewrite": 1,
     "URL Rewrite": 690,
-    "Body Rewrite": 83,
+    "Body Rewrite": 82,
     "Map Local": 878,
-    "Script": 161,
+    "Script": 162,
     "MITM": 1
   },
   "reviewed_base_assembly_entries": 3683,
-  "base_entries_preserved": 3260,
+  "base_entries_preserved": 3259,
   "baseline_mitm_hosts_preserved": 939,
   "final_mitm_hosts": 1492,
   "native_adapters_preserved": 2,
@@ -16336,7 +16336,14 @@
     ],
     "static_only": true
   },
-  "base_entries_byte_preserved": 3260,
+  "goofish_response_repair": {
+    "original_entry_id": "79525f25d40a915947adbf939a4a56bf01a10cb8267f9cd60705051cecf2219b",
+    "result_entry_id": "22294296a3ac21896b6adc64af14c9216bc44ad762a3269e20f49bf165446ca2",
+    "max_size": 2097152,
+    "new_mitm_hosts": [],
+    "static_only": true
+  },
+  "base_entries_byte_preserved": 3259,
   "limitations": [
     "Not tested in Surge or the affected apps.",
     "Finite regex examples are not an exhaustive overlap/equivalence proof.",

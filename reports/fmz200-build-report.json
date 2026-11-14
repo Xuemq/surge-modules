@@ -12133,16 +12133,23 @@
     ],
     "static_only": true
   },
+  "goofish_response_repair": {
+    "original_entry_id": "79525f25d40a915947adbf939a4a56bf01a10cb8267f9cd60705051cecf2219b",
+    "result_entry_id": "22294296a3ac21896b6adc64af14c9216bc44ad762a3269e20f49bf165446ca2",
+    "max_size": 2097152,
+    "new_mitm_hosts": [],
+    "static_only": true
+  },
   "status": "single_source_static_pass",
-  "output_sha256": "2af311aad24da8db2233947fd21419c189d3310e74ae8bc7237899a962b7a884",
+  "output_sha256": "6c0109af8602aa05afd2a9c147b47dd21456921bfbc7fc8cbec035326670a197",
   "counts_after": {
     "General": 1,
     "Rule": 2027,
     "Header Rewrite": 1,
     "URL Rewrite": 397,
-    "Body Rewrite": 74,
+    "Body Rewrite": 73,
     "Map Local": 643,
-    "Script": 130,
+    "Script": 131,
     "MITM": 1
   },
   "changes_by_kind": {

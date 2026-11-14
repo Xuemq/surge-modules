@@ -274,6 +274,9 @@ def optimize_single(data, source, policy, *, final_repairs=True):
     from .reviewed import apply_reviewed
     result, audit = apply_reviewed(result, policy.get('reviewed_repairs') if final_repairs else None)
     report['reviewed_repairs'] = audit
+    if final_repairs and policy.get('goofish_response_repair') is True:
+        from .goofish import apply_goofish
+        result, report['goofish_response_repair'] = apply_goofish(result)
     parsed=parse_module(result.encode(),source+'-optimized')
     for entry in parsed.entries:
         if entry.section != 'Script':

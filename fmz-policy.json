@@ -9696,5 +9696,6 @@
       ],
       "reason": "Explicitly confirmed exact HTTPS decryption hosts for existing script bindings on 2026-11-01."
     }
-  }
+  },
+  "goofish_response_repair": true
 }

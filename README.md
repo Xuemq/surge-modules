@@ -115,3 +115,7 @@ python -m surge_merge check-updates --manifest sources.json --report work/update
 - [Surge Scripting](https://manual.nssurge.com/scripting/overview.html)
 
 本项目不隶属于 Surge 或任何上游规则作者，也不以合并结果取代上游维护者的说明。
+
+## 独立本机开发模块
+
+[Local Device Loopback](https://raw.githubusercontent.com/Xuemq/surge-modules/main/modules/local-device-loopback.sgmodule) 按用户提供的设置独立保存（已纠正 `auto` 的注释），不合入两份去广告订阅。启用会改变虚拟接口及 `10.7.0.1/32` 路由；未代为启用、未实机验证。闲鱼推荐响应的有限 2 MiB 修复见 [说明](docs/goofish-response-2026-11-14.md)。

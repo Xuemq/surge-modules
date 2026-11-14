@@ -144,6 +144,10 @@ def build_combined(source_bytes, bundle):
     text, serialization = repair_serialization(text, bundle.get('serialization_repairs'))
     from .reviewed import apply_reviewed
     text, audit = apply_reviewed(text, bundle.get('reviewed_repairs'))
+    goofish_audit = None
+    if bundle.get('goofish_response_repair') is True:
+        from .goofish import apply_goofish
+        text, goofish_audit = apply_goofish(text)
     final = parse_module(text.encode(), 'merged-repaired-release')
     final_ids = {e.id for e in final.entries}
     compact_stages = {
@@ -163,7 +167,7 @@ def build_combined(source_bytes, bundle):
         'base_entries_preserved': sum(e.id in final_ids for e in modules[0].entries), 'baseline_mitm_hosts_preserved': len(base_hosts),
         'final_mitm_hosts': len(next((host_list(e.raw.partition('=')[2].strip())[1] for e in final.entries if e.section == 'MITM'), [])), 'native_adapters_preserved': len(adapters),
         'finite_overlap_review': guard, 'stages': compact_stages, 'merge': compact_merge,
-        'serialization_repairs': serialization, 'reviewed_repairs': audit,
+        'serialization_repairs': serialization, 'reviewed_repairs': audit, 'goofish_response_repair': goofish_audit,
         'base_entries_byte_preserved': sum(e.id in final_ids for e in modules[0].entries),
         'limitations': ['Not tested in Surge or the affected apps.',
             'Finite regex examples are not an exhaustive overlap/equivalence proof.',
