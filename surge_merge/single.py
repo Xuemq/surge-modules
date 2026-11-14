@@ -256,6 +256,8 @@ def optimize_single(data, source, policy, *, final_repairs=True):
     for key in sorted(set(metadata) - metadata_written):
         header.insert(-1, f'#!{key}={metadata[key]}')
         report['changes'].append({'kind':'module-metadata','field':key,'value':metadata[key]})
+    from .host_scope import exclude_reviewed_hosts
+    out = exclude_reviewed_hosts(out, policy.get('host_exclusion'), report)
     from .order import restore_reviewed_order
     out = restore_reviewed_order(out, policy.get('order_restoration'), report)
     lines = header + out

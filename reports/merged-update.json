@@ -3,12 +3,12 @@
   "scope": "reviewed-three-source",
   "static_only": true,
   "source_sha256": {
-    "fmz200": "cc306fc3e061d106d5197a5a1be42f940193c32bc7234302ff31b357f4a01076",
+    "fmz200": "c0f86fc48a01da7bd1344ab084eeeb47b6067677e75b526ccd460d785c9418c1",
     "blackmatrix7": "66a8282facc2c339363bdf924b0a65eeaf11b57acf4b5839538044303a2d388d",
     "moyu": "9a3443554fe38d94c1b65d648c89f408c87574c674d4a7f4550c758d5d75639b"
   },
-  "module_sha256": "0a1d4ea3980fee094dabd2c5cb8c1a439b64332db4853334df85fb76a97305be",
-  "policy_sha256": "ec2801df2836fb00d0f05066baf90b5566d291b2c91f4fbba9e0f5e9e12bcf57",
+  "module_sha256": "7f0624b40e917f26ff18f6f2e14cf2227bbbee184f8dd611b569aa92742f0d79",
+  "policy_sha256": "bbebe22f610d998119be10e014b9a23514cb2ff8b9f5cd77a1c099fd27d0cef1",
   "support_sha256": {
     "licenses/fmz200-GPL-3.0.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
     "licenses/blackmatrix7-GPL-2.0.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
@@ -24,5 +24,5 @@
   "conversion_exclusion_count": 1,
   "conflict_decision_count": 374,
   "overlap_witness_count": 127,
-  "modification_date": "2026-11-01"
+  "modification_date": "2026-11-14"
 }

@@ -8,9 +8,44 @@
 #!tg-channel=https://t.me/inaisi
 #!tag=去广告, fmz200, 奶思
 #!system=ios
-#!date=2026-10-30 16:26:43
+#!date=2026-11-11 22:01:46
 #!remark=下方的所有规则都标注了对应的hostname，可能存在错误或者遗漏，欢迎反馈。对于无法/可选MITM的hostname都特别做了“如开启可自行添加主机名”提示，如果提示后面没有标注主机名则包含所有主机名，否则只包含提示语后面的主机名。
 #!arguments=12306_enable:true
+# >>>>>>>>>>>>>>> 🟣 <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ !! ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ 1 ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ 2 ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ 3 ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ 5 ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ A ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ B ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ C ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ D ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ E ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ F ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ G ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ H ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ I ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ J ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ L ✅ <<<<<<<<<<<<<<
+# > 联掌门户去广告
+# hostname = lzmh.lz-qs.com:6025, yuudnn.lz-qs.com:9220, yuudnn.lz-qs.com
+# HTTP 5090 端口也需要进入 HTTP 引擎才能匹配 Map Local。
+# >>>>>>>>>>>>>>> ✅ M ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ N ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ O ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ P ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ Q ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ R ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ S ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ U ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ V ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ W ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ X ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ Y ✅ <<<<<<<<<<<<<<
+# >>>>>>>>>>>>>>> ✅ Z ✅ <<<<<<<<<<<<<<
 # >>>>>>>>>>>>>>> 🟣 <<<<<<<<<<<<<<
 # >>>>>>>>>>>>>>> ✅ !! ✅ <<<<<<<<<<<<<<
 # > 广告联盟
@@ -185,6 +220,7 @@
 # > bshare
 # >>>>>>>>>>>>>>> ✅ C ✅ <<<<<<<<<<<<<<
 # > 财新网
+# hostname = gg.caixin.com
 # > 车来了
 # hostname = pic1.chelaile.net.cn, api.chelaile.net.cn, atrace.chelaile.net.cn, web.chelaile.net.cn, cdn.*.chelaileapp.cn
 # > 创维
@@ -673,6 +709,7 @@
 # > 当当阅读
 # hostname = e.dangdang.com, api.dangdang.com, mapi.dangdang.com
 # > 得物
+# hostname = app.dewu.com, cdn.poizon.com
 # 开屏广告 【Runestoner】分享
 # > 嘀嗒出行
 # hostname = capis*.didapinche.com, adx-cn.anythinktech.com, www.didapinche.com
@@ -772,6 +809,7 @@
 # > 盒马
 # hostname = acs.m.taobao.com, acs-m.freshippo.com
 # > 横店电影小程序
+# hostname = api.hengdianfilm.com
 # 开屏广告
 # > 红版报
 # hostname = fbchina.flipchina.cn
@@ -1012,6 +1050,7 @@
 # > 腾讯体育
 # hostname = news.ssp.qq.com, sports3.gtimg.com
 # > 腾讯新闻
+# hostname = r.inews.qq.com, news.ssp.qq.com
 #^https?:\/\/r\.inews\.qq\.com\/getSplash\?apptype=ios&startarticleid=&__qnr= reject-img
 # > 腾讯游戏
 # hostname = qt.qq.com
@@ -1074,7 +1113,6 @@
 # hostname = snailsleep.net
 # > 无他相机
 # hostname = api-release.wuta-cam.com, res-release.wuta-cam.com
-# > WIFI万能钥匙
 # > WPS
 # hostname = ios.wps.cn, mobile-pic.cache.iciba.com
 # >>>>>>>>>>>>>>> ✅ X ✅ <<<<<<<<<<<<<<
@@ -1402,6 +1440,7 @@
 # 未登录时个人界面广告
 # >>>>>>>>>>>>>>> ✅ C ✅ <<<<<<<<<<<<<<
 # > 彩云天气
+# hostname = wrapper.cyapi.cn, api.caiyunapp.com, starplucker.cyapi.cn
 # > 菜鸟裹裹
 # hostname = cn-acs.m.cainiao.com, amdc.m.taobao.com
 # 首页 好物推荐,商品推广,底部标签页,快递详情页,问卷调查,主页图标
@@ -1440,6 +1479,7 @@
 # 更新弹窗 感谢【企鹅】分享
 # 我的页面广告
 # > 得物
+# hostname = app.dewu.com, cdn.poizon.com
 # > 低端影视
 # hostname = img.ddrk.me, ddrk.me
 # > 滴滴出行
@@ -1527,6 +1567,7 @@
 # > 公考雷达
 # hostname = api.gongkaoleida.com
 # > 故宫博物馆小程序
+# hostname = gugongmini.dpm.org.cn
 # 开屏广告
 # > 挂号网（微医）
 # hostname = kano.guahao.cn, app.wy.guahao.com
@@ -1571,6 +1612,7 @@
 # > 盒马
 # hostname = acs.m.taobao.com, acs-m.freshippo.com
 # > 横店电影小程序
+# hostname = api.hengdianfilm.com
 # 顶部横幅广告
 # 中间横幅广告
 # > 虎扑
@@ -1669,6 +1711,7 @@
 # > 懒人听书
 # hostname = 118.178.214.118, dapis.mting.info, display.wting.info
 # > 乐堡潮玩馆小程序
+# hostname = tbgapplet.carlsberg.asia
 # 开屏广告+弹窗广告
 # > 联想至像打印
 # hostname = abcapi.lenovoimage.com
@@ -1689,6 +1732,7 @@
 # > Line
 # hostname = a.line.me, ad.line-scdn.net, w.line.me, gw.line.naver.jp, lan.line.me, buy.line.me, crs-event.line.me, obs.line-scdn.net, d.line-scdn.net, scdn.line-apps.com, sch.line.me, static.line-scdn.net, nelo2-col.linecorp.com, uts-front.line-apps.com, cix.line-apps.com, legy.line-apps.com, ec-bot-obs.line-scdn.net
 # > LING Club-原菱菱邦
+# hostname = cdn-oss.00bang.cn, api.00bang.cn
 # (第一条一劳永逸,误杀很多,后面几条没有误杀,需要频繁更新规则)
 # > LocSim
 # hostname = app.aa-ab.com
@@ -1748,6 +1792,7 @@
 # > 民生银行
 # hostname = www.cmbc.com.cn, rs.creditcard.cmbc.com.cn
 # > 全民生活
+# hostname = rs.creditcard.cmbc.com.cn
 # >>>>>>>>>>>>>>> ✅ N ✅ <<<<<<<<<<<<<<
 # > 奈菲影视
 # hostname = www.nfmovies.com
@@ -2037,8 +2082,6 @@
 # > WiFi万能钥匙
 # hostname = cds.wifi188.com
 # 首页弹窗广告
-# > WIFI万能钥匙
-# 首页弹窗广告
 # >>>>>>>>>>>>>>> ✅ X ✅ <<<<<<<<<<<<<<
 # > 米游社
 # hostname = upload-bbs.mihoyo.com
@@ -2294,6 +2337,7 @@
 # > 中国移动云盘
 # hostname = mcmm.caiyun.feixin.10086.cn, mrp.mcloud.139.com, ad.mcloud.139.com, middle.yun.139.com
 # > 中国银行 缤纷生活
+# hostname = mlife.jf365.boc.cn
 # > 中国知网
 # hostname = xyz.cnki.net
 # > 中通快递
@@ -2380,6 +2424,7 @@
 # 登录后个人界面广告
 # >>>>>>>>>>>>>>> ✅ C ✅ <<<<<<<<<<<<<<
 # > 财新网
+# hostname = gg.caixin.com
 # > 菜鸟裹裹
 # hostname = cn-acs.m.cainiao.com, amdc.m.taobao.com
 # 消息中心
@@ -2406,6 +2451,7 @@
 # > 飞客茶馆
 # hostname = api.flydigi.com
 # > 粉笔
+# hostname = tiku.fenbi.com
 # > 复游会微信小程序
 # hostname = apis.folidaymall.com
 # >>>>>>>>>>>>>>> ✅ G ✅ <<<<<<<<<<<<<<
@@ -2415,9 +2461,11 @@
 # > 盒马
 # hostname = acs.m.taobao.com, acs-m.freshippo.com
 # > 汇付天下
+# hostname = mcsp.cloudpnr.com, saas-ad.cloudpnr.com
 # 感谢【可莉】分享
 # >>>>>>>>>>>>>>> ✅ I ✅ <<<<<<<<<<<<<<
 # > IT之家
+# hostname = napi.ithome.com
 # 移除 轮播图 置顶文章 信息流广告
 # >>>>>>>>>>>>>>> ✅ J ✅ <<<<<<<<<<<<<<
 # > 建行生活
@@ -2434,7 +2482,9 @@
 # hostname = audiobookpay.kuwo.cn, mgxhtj.kuwo.cn, nmobi.kuwo.cn, searchrecterm.kuwo.cn, musicpay.kuwo.cn, vip1.kuwo.cn
 # 会员
 # > 夸克
+# hostname = open-cms-api.uc.cn, open-cms-api.quark.cn
 # > 快手联盟,优量汇,穿山甲「广告联盟」
+# hostname = api-access.pangolin-sdk-toutiao.com, mi.gdt.qq.com, open.e.kuaishou.com
 # > Keep
 # hostname = api.gotokeep.com, kad.gotokeep.com, static1.keepcdn.com
 # 我的页面去推广
@@ -2486,6 +2536,7 @@
 # hostname = appapi.51job*.com, cupid.51job*.comhostname
 # 我的页净化
 # > 去哒
+# hostname = iqushangwang.8quan.com
 # 首页开屏广告 感谢【德克萨斯】分享
 # >>>>>>>>>>>>>>> ✅ R ✅ <<<<<<<<<<<<<<
 # > 人人视频
@@ -2500,6 +2551,7 @@
 # RRTV_Watch_V4
 # RRTV_User_Info
 # > Reddit
+# hostname = gql.reddit.com, gql-fed.reddit.com
 # 过滤推广 关NSFW提示 感谢【xream】分享
 # >>>>>>>>>>>>>>> ✅ S ✅ <<<<<<<<<<<<<<
 # > 什么值得买
@@ -2517,11 +2569,13 @@
 # > 淘宝
 # hostname = acs.m.taobao.com, guide-acs.m.taobao.com, poplayer.template.alibaba.com
 # > 腾讯新闻
+# hostname = r.inews.qq.com, news.ssp.qq.com
 # > 途虎养车
 # hostname = mkt-gateway.tuhu.cn, cl-gateway.tuhu.cn, gateway.tuhu.cn
 # >>>>>>>>>>>>>>> ✅ U ✅ <<<<<<<<<<<<<<
 # >>>>>>>>>>>>>>> ✅ V ✅ <<<<<<<<<<<<<<
 # > vgTime
+# hostname = app02.vgtime.com
 # App去开屏广告(需全新应用). 若要去新闻列表广告需要搭配广告联盟模块
 # >>>>>>>>>>>>>>> ✅ W ✅ <<<<<<<<<<<<<<
 # > 网易有道词典
@@ -2539,6 +2593,7 @@
 # hostname = weixin110.qq.com, security.wechat.com
 # 微信跳过中间界面，支付宝链接、被封禁链接进行通知弹窗跳转，在微信中用快照显示被封禁的链接（可选），在微信中进行强制重定向（可选），群聊 / 扫码均可使用，可选项可在脚本 2、3 行更改，也可在 BoxJs 中更改。
 # > 温尼伯站
+# hostname = vue3-api.zhixiny.cn
 # >>>>>>>>>>>>>>> ✅ X ✅ <<<<<<<<<<<<<<
 # > 闲鱼
 # hostname = acs.m.goofish.com, g-acs.m.goofish.com
@@ -2550,6 +2605,7 @@
 # 搜索结果信息流广告
 # 同城页横幅广告
 # > 香蕉是一种水果
+# hostname = *.pipiapps.com, *.fuliapps.com, *.xiangjiaoapps.com, *.xiangxiangapps.com
 # > 小红书
 # hostname = edith.xiaohongshu.com, www.xiaohongshu.com, ci.xiaohongshu.com, rec.xiaohongshu.com, so.xiaohongshu.com, edith.rnote.com, www.rnote.com, ci.rnote.com, so.rnote.com, rec.rnote.com
 # 搜索页
@@ -2560,6 +2616,7 @@
 # > 小芒
 # hostname = mgesq.api.mgtv.com, *.hitv.com
 # > 小米商城
+# hostname = api.m.mi.com
 # > 小兔充充
 # hostname = ad.xiaotucc.com, mapi.xiaotucc.com
 # > 笑容加
@@ -2592,42 +2649,8 @@
 # 回答详情页 - 评论区顶部、下一个回答
 # 其他 - 服务器推送配置
 # > 中国国际航空
+# hostname = m.airchina.com.cn
 # > 转转
 # hostname = app.zhuanzhuan.com
 # “我的”页面去除冗余的模块
 # >>>>>>>>>>>>>>> 🟣 <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> 🟣 <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ !! ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ 1 ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ 2 ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ 3 ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ 5 ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ A ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ B ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ C ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ D ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ E ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ F ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ G ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ H ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ I ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ J ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ L ✅ <<<<<<<<<<<<<<
-# > 联掌门户去广告
-# hostname = lzmh.lz-qs.com:6025, yuudnn.lz-qs.com:9220, yuudnn.lz-qs.com
-# HTTP 5090 端口也需要进入 HTTP 引擎才能匹配 Map Local。
-# >>>>>>>>>>>>>>> ✅ M ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ N ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ O ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ P ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ Q ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ R ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ S ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ U ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ V ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ W ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ X ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ Y ✅ <<<<<<<<<<<<<<
-# >>>>>>>>>>>>>>> ✅ Z ✅ <<<<<<<<<<<<<<
