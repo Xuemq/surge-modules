@@ -127,18 +127,9 @@ class PublishedGoofish(unittest.TestCase):
             self.assertEqual(text.count(SCRIPT), 1)
             self.assertNotIn(ORIGINAL, text)
 
-    def test_loopback_stays_separate_and_exact(self):
+    def test_removed_loopback_is_not_published(self):
         from pathlib import Path
         root = Path(__file__).resolve().parents[1]
-        expected = '''#!name=Local Device Loopback
-#!desc=Reflect 10.7.0.1 back to this device for on-device developer tools.
-[General]
-ipv6-vif = auto // 本地网络支持有效 IPv6 时配置 IPv6 地址；不保证关闭蜂窝后隧道持续运行
-tun-included-routes = %INSERT% 10.7.0.1/32
-
-[IP Rewrite]
-10.7.0.1 = reflect
-'''
-        self.assertEqual((root / 'modules/local-device-loopback.sgmodule').read_text(), expected)
+        self.assertFalse((root / 'modules/local-device-loopback.sgmodule').exists())
         for name in ('fmz200', 'merged'):
             self.assertNotIn('10.7.0.1 = reflect', (root / ('modules/' + name + '.optimized.sgmodule')).read_text())
