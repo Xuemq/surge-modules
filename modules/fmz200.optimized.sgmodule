@@ -11,7 +11,7 @@
 #!remark=下方的所有规则都标注了对应的hostname，可能存在错误或者遗漏，欢迎反馈。对于无法/可选MITM的hostname都特别做了“如开启可自行添加主机名”提示，如果提示后面没有标注主机名则包含所有主机名，否则只包含提示语后面的主机名。
 #!arguments=12306_enable:true,DT:false,FX:true,HMPR:false,MY:true,PRCN:true,PRDRD:false,PRGG:true,PRMST:true,PRRK:false,PRRR:true,PRSCVPT:false,PRST:false,displayUpList:"show",logLevel:"error",per_filter_video_thread:"0",purifyComment:true,sponsorBlock:true,tab:true,useractivity:true
 
-# Modified 2026-11-14 by Xuemq: exact safe deduplication; restored upstream defaults; unique script labels.
+# Modified 2026-11-21 by Xuemq: exact safe deduplication; restored upstream defaults; unique script labels.
 # Derived only from fmz200/wool_scripts. Licensed under the upstream GNU GPL v3; see licenses/fmz200-GPL-3.0.txt.
 # No blackmatrix7 or ddgksf2013 rule contents have been merged.
 # Static validation only. External script/resource URLs retain upstream behavior.
@@ -1069,17 +1069,16 @@ DOMAIN,lc.map.baidu.com,REJECT
 
 # > 百度贴吧
 # hostname = tiebac.baidu.com
-DOMAIN,180.76.76.200,REJECT
 # 屏蔽域名dns查询, REJECT
 IP-CIDR,180.76.76.200/32,REJECT,no-resolve
 
 # > 百姓网
+# Optimizer: excluded reviewed scope entry at upstream line 1068; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1069; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1070; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1071; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1072; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1073; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1074; see build report.
 
 # > 百意
 DOMAIN-SUFFIX,bayimob.com,REJECT
@@ -1091,6 +1090,7 @@ DOMAIN-SUFFIX,titan.babytree.com,REJECT
 DOMAIN-SUFFIX,titan01.babytree.com,REJECT
 
 # > 暴风影音
+# Optimizer: excluded reviewed scope entry at upstream line 1085; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1086; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1087; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1088; see build report.
@@ -1135,7 +1135,6 @@ DOMAIN-SUFFIX,titan01.babytree.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 1127; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1128; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1129; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1130; see build report.
 
 # > 爆米花
 DOMAIN-SUFFIX,a.baomihua.com,REJECT
@@ -1221,9 +1220,9 @@ DOMAIN-SUFFIX,photozoomchina.com,REJECT
 DOMAIN-SUFFIX,xitongqingli.com,REJECT
 
 # > Camera360
+# Optimizer: excluded reviewed scope entry at upstream line 1215; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1216; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1217; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1218; see build report.
 
 # > CNN
 DOMAIN-SUFFIX,customad.cnn.com,REJECT
@@ -1244,9 +1243,9 @@ DOMAIN-SUFFIX,medal.blog.csdn.net,REJECT
 # >>>>>>>>>>>>>>> ✅ D ✅ <<<<<<<<<<<<<<
 
 # > 当当网
+# Optimizer: excluded reviewed scope entry at upstream line 1238; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1239; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1240; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1241; see build report.
 
 # > 滴滴青桔
 # hostname = pt-starimg.didistatic.com, omgup*.xiaojukeji.com
@@ -1266,9 +1265,9 @@ DOMAIN-KEYWORD,image.bianxianmao.com,REJECT
 
 # > 叮咚买菜
 # hostname = maicai.api.ddxq.mobi, gw.api.ddxq.mobi, user.api.ddxq.mobi
-# Optimizer: excluded reviewed scope entry at upstream line 1262; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 1261; see build report.
 DOMAIN,ddfs-public.ddimg.mobi,REJECT
-# Optimizer: excluded reviewed scope entry at upstream line 1264; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 1263; see build report.
 
 # > 东方财富
 # hostname = app.ceair.com
@@ -1298,14 +1297,14 @@ DOMAIN-KEYWORD,p3.pstatp.com,REJECT
 
 # > 斗鱼直播
 # hostname = daoyu.sdo.com, rtbapi.douyucdn.cn, staticlive.douyucdn.cn, capi.douyucdn.cn, douyucdn.cn
+# Optimizer: excluded reviewed scope entry at upstream line 1293; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1294; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1295; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1296; see build report.
 
 # > 豆瓣
 # hostname = api.douban.com
+# Optimizer: excluded reviewed scope entry at upstream line 1299; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1300; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1301; see build report.
 
 # > 多多视频
 DOMAIN-SUFFIX,bayescom.com,REJECT
@@ -1323,11 +1322,11 @@ IP-CIDR,211.161.101.110/32,REJECT,no-resolve
 
 # > 饿了么
 # hostname = elemecdn.com, fuss10.elemecdn.com, cube.elemecdn.com, www1.elecfans.com, nr-op.elemecdn.com
+# Optimizer: excluded reviewed scope entry at upstream line 1318; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1319; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1320; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1321; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1322; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1323; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ F ✅ <<<<<<<<<<<<<<
@@ -1369,6 +1368,7 @@ DOMAIN,adv-ads.variflight.com,REJECT
 DOMAIN,app-ad.variflight.com,REJECT
 
 # > 风行网
+# Optimizer: excluded reviewed scope entry at upstream line 1365; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1366; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1367; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1368; see build report.
@@ -1379,7 +1379,6 @@ DOMAIN,app-ad.variflight.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 1373; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1374; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1375; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1376; see build report.
 
 # > 凤凰新媒体
 DOMAIN-SUFFIX,deliver.ifeng.com,REJECT
@@ -1410,12 +1409,12 @@ DOMAIN-SUFFIX,staticxx.facebook.com,REJECT
 # >>>>>>>>>>>>>>> ✅ G ✅ <<<<<<<<<<<<<<
 
 # > 赶集网
+# Optimizer: excluded reviewed scope entry at upstream line 1406; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1407; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1408; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1409; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1410; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1411; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1412; see build report.
 
 # > 高德地图
 # hostname = m*.amap.com, optimus-ads.amap.com, amap-aos-info-nogw.amap.com
@@ -1453,7 +1452,7 @@ DOMAIN,apis.alenable.com,REJECT
 
 # > 国美电器
 # hostname = prom.mobile.gome.com.cn
-# Optimizer: excluded reviewed scope entry at upstream line 1450; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 1449; see build report.
 
 # > 国双 (Gridsum)
 DOMAIN-SUFFIX,gridsumdissector.cn,REJECT
@@ -1571,30 +1570,31 @@ DOMAIN-SUFFIX,res.hunantv.com,REJECT
 
 # > 虎扑
 # hostname = games.mobileapi.hupu.com, du.hupucdn.com, i*.hoopchina.com.cn, goblin.hupu.com
+# Optimizer: excluded reviewed scope entry at upstream line 1569; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1570; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1571; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1572; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1573; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1574; see build report.
 
 # > 虎牙直播
 # hostname = cdn.wup.huya.com, business.msstatic.com, cdnfile1.msstatic.com, live-ads.huya.com
 # 开屏广告, REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 1578; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1579; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1580; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1581; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1582; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1583; see build report.
 DOMAIN-SUFFIX,v1d.szbdyd.com,REJECT
-# Optimizer: excluded reviewed scope entry at upstream line 1585; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 1584; see build report.
 
 # > 互传
 DOMAIN-SUFFIX,ad.apk.vivo.com.cn,REJECT
 
 # > 沪江网校
-# Optimizer: excluded reviewed scope entry at upstream line 1591; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 1590; see build report.
 
 # > 华数TV
+# Optimizer: excluded reviewed scope entry at upstream line 1593; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1594; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1595; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1596; see build report.
@@ -1602,7 +1602,6 @@ DOMAIN-SUFFIX,ad.apk.vivo.com.cn,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 1598; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1599; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1600; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1601; see build report.
 
 # > 华为商城
 DOMAIN-SUFFIX,hiad.vmall.com,REJECT
@@ -1642,9 +1641,9 @@ IP-CIDR,114.119.160.0/21,REJECT,no-resolve
 
 # > 驾校一点通
 # hostname = richmanrules.ksedt.com, api.jxedt.com, richmanapi.jxedt.com
+# Optimizer: excluded reviewed scope entry at upstream line 1640; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1641; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1642; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1643; see build report.
 
 # > 建行生活
 # hostname = yunbusiness.ccb.com, g.alicdn.com, waimai-guide.ele.me
@@ -1761,25 +1760,26 @@ DOMAIN-SUFFIX,ad.cninfo.com.cn,REJECT
 # >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
 
 # > 酷6网
+# Optimizer: excluded reviewed scope entry at upstream line 1759; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1760; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1761; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1762; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1763; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1764; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1765; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1766; see build report.
 
 # > 酷狗音乐
+# Optimizer: excluded reviewed scope entry at upstream line 1768; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1769; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1770; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1771; see build report.
 DOMAIN,g.koowo.com,REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 1772; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1773; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1774; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1775; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1776; see build report.
 
 DOMAIN,adsmind.gdtimg.com,REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 1778; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1779; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1780; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1781; see build report.
@@ -1794,8 +1794,8 @@ DOMAIN,adsmind.gdtimg.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 1790; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1791; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1792; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1793; see build report.
 DOMAIN-SUFFIX,oth.eve.mdt.qq.com,REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 1794; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1795; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1796; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1797; see build report.
@@ -1825,10 +1825,10 @@ DOMAIN-SUFFIX,oth.eve.mdt.qq.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 1821; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1822; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1823; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1824; see build report.
 
 # > 酷我音乐
 # hostname = audiobookpay.kuwo.cn, mgxhtj.kuwo.cn, nmobi.kuwo.cn, searchrecterm.kuwo.cn, musicpay.kuwo.cn, vip1.kuwo.cn
+# Optimizer: excluded reviewed scope entry at upstream line 1827; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1828; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1829; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1830; see build report.
@@ -1845,7 +1845,6 @@ DOMAIN-SUFFIX,oth.eve.mdt.qq.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 1841; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1842; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 1843; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 1844; see build report.
 
 # > 快递100
 # hostname = p.kuaidi100.com, video-dsp.pddpic.com, t-dsp.pinduoduo.com, images.pinduoduo.com
@@ -2010,8 +2009,8 @@ DOMAIN,httpdns.n.netease.com,REJECT
 DOMAIN,httpdns.calorietech.com,REJECT
 # 拦截广告下发
 DOMAIN,hc-ssp.sm.cn,REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 2020; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2021; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2022; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ L ✅ <<<<<<<<<<<<<<
@@ -2033,6 +2032,7 @@ DOMAIN-SUFFIX,staticadm.leju.com,REJECT
 
 # > 乐视
 DOMAIN,emma-414870e223.huodonghezi.com,REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 2043; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2044; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2045; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2046; see build report.
@@ -2050,7 +2050,6 @@ DOMAIN,emma-414870e223.huodonghezi.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 2058; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2059; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2060; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2061; see build report.
 
 # > 联想
 # hostname = api.club.lenovo.cn
@@ -2122,6 +2121,7 @@ DOMAIN-KEYWORD,c-hzgt2.getui.com,REJECT
 
 # > 芒果TV
 # hostname = *.mgtv.com
+# Optimizer: excluded reviewed scope entry at upstream line 2133; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2134; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2135; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2136; see build report.
@@ -2150,11 +2150,10 @@ DOMAIN-KEYWORD,c-hzgt2.getui.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 2159; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2160; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2161; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2162; see build report.
 
 # > 猫扑 (Mop)
+# Optimizer: excluded reviewed scope entry at upstream line 2164; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2165; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2166; see build report.
 
 # > 美图秀秀
 # hostname = mea.meitudata.com, adui.tg.meitu.com
@@ -2217,6 +2216,7 @@ DOMAIN-SUFFIX,aries.mzres.com,REJECT
 
 # > 咪咕视频
 # hostname = ggc.miguvideo.com, public-deliver9.miguvideo.com, display*-sc.miguvideo.com, recommend-dy.miguvideo.com, app-sc.miguvideo.com, common-sc.miguvideo.com, ggx*.miguvideo.com, ggic*.miguvideo.com
+# Optimizer: excluded reviewed scope entry at upstream line 2228; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2229; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2230; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2231; see build report.
@@ -2224,7 +2224,6 @@ DOMAIN-SUFFIX,aries.mzres.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 2233; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2234; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2235; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2236; see build report.
 
 # > 米家
 # hostname = home.mi.com
@@ -2238,13 +2237,14 @@ DOMAIN-KEYWORD,cm-10-35.getui.com,REJECT
 
 
 # > 蘑菇街
-# Optimizer: excluded reviewed scope entry at upstream line 2251; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 2250; see build report.
 
 # > 墨迹天气
-# Optimizer: excluded reviewed scope entry at upstream line 2254; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 2253; see build report.
 DOMAIN-KEYWORD,android.bugly.qq.com,REJECT
 DOMAIN-KEYWORD,av1.xdrig.com,REJECT
 DOMAIN-KEYWORD,adash.man.aliyuncs.com,REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 2257; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2258; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2259; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2260; see build report.
@@ -2254,7 +2254,6 @@ DOMAIN-KEYWORD,adash.man.aliyuncs.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 2264; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2265; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2266; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2267; see build report.
 
 # > MacKeeper
 DOMAIN-SUFFIX,mackeeper.com,REJECT
@@ -2384,6 +2383,7 @@ DOMAIN,regist.fotoable.com,REJECT
 DOMAIN,cdn.adapi.fotoable.com,REJECT
 
 # > PPTV
+# Optimizer: excluded reviewed scope entry at upstream line 2396; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2397; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2398; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2399; see build report.
@@ -2397,15 +2397,14 @@ DOMAIN,cdn.adapi.fotoable.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 2407; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2408; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2409; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2410; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ Q ✅ <<<<<<<<<<<<<<
 
 # > 七猫小说
 # hostname = open.e.kuaishou.cn, api-access.pangolin-sdk-toutiao-b.com, api-access.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao1.com, dsp-x.jd.com, api-cfg.wtzw.com, p1-lm.adukwai.com, lf-cdn-tos.bytescm.com
+# Optimizer: excluded reviewed scope entry at upstream line 2416; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2417; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2418; see build report.
 DOMAIN,mobads-pre-config.cdn.bcebos.com,REJECT
 
 # > 齐鲁网
@@ -2414,8 +2413,9 @@ DOMAIN-SUFFIX,g4.iqilu.com,REJECT
 
 # > 汽车之家
 # hostname = adproxy.autohome.com.cn, app2.autoimg.cn
-# Optimizer: excluded reviewed scope entry at upstream line 2431; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 2430; see build report.
 DOMAIN-KEYWORD,collectionpv.che168.com,REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 2432; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2433; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2434; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2435; see build report.
@@ -2446,7 +2446,6 @@ DOMAIN-KEYWORD,collectionpv.che168.com,REJECT
 # Optimizer: excluded reviewed scope entry at upstream line 2460; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2461; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2462; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2463; see build report.
 
 # > 汽水音乐
 # hostname = webcast-open.douyin.com, beta-luna.douyin.com, ether-pack.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao?.com, sf*-fe-tos.pglstatp-toutiao.com, lf-cdn-tos.bytescm.com
@@ -2517,7 +2516,7 @@ DOMAIN-SUFFIX,a1.peoplecdn.cn,REJECT
 
 # > 人人视频
 # hostname = api.rr.tv
-# Optimizer: excluded reviewed scope entry at upstream line 2578; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 2577; see build report.
 DOMAIN-SUFFIX,ebp.renren.com,REJECT
 DOMAIN-SUFFIX,jebe.renren.com,REJECT
 
@@ -2567,7 +2566,7 @@ DOMAIN-SUFFIX,js.cnmo.com,REJECT
 
 # > 书旗小说
 # hostname = ut2.shuqistat.com, dsp.toutiao.com, sf3-be-pack.pglstatp-toutiao.com, api-access.pangolin-sdk-toutiao.com, sq.sljkj.com, ocean.shuqireader.com, img-tailor.11222.cn, message.shuqireader.com, feedback.uc.cn, *.shuqireader.com, 101.91.69.26
-# Optimizer: excluded reviewed scope entry at upstream line 2630; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 2629; see build report.
 
 # > 数盟 (Shuzilm)
 DOMAIN-SUFFIX,shuzilm.cn,REJECT
@@ -2688,11 +2687,11 @@ DOMAIN-SUFFIX,888.tv.sohu.com,REJECT
 
 # > 苏宁易购
 # hostname = mpcs.suning.com, image.suning.com, luckman.suning.com
+# Optimizer: excluded reviewed scope entry at upstream line 2751; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2752; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2753; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2754; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2755; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2756; see build report.
 
 # > Sape
 DOMAIN-SUFFIX,sape.ru,REJECT
@@ -2706,10 +2705,10 @@ DOMAIN,adsapi.snapchat.com,REJECT
 
 # > Soul
 # hostname = 47.110.187.87, ssp.soulapp.cn, chat-live.soulapp.cn, api-chat.soulapp.cn, api-account.soulapp.cn, api-global.soulapp.me, api-a.soulapp.cn, api-pay.soulapp.cn, gateway-mobile-gray.soulapp.cn, post.soulapp.cn, api-user.soulapp.cn
+# Optimizer: excluded reviewed scope entry at upstream line 2769; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2770; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2771; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2772; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2773; see build report.
 IP-CIDR,47.56.131.76/32,REJECT,no-resolve
 IP-CIDR,47.97.215.55/32,REJECT,no-resolve
 IP-CIDR,47.99.42.29/32,REJECT,no-resolve
@@ -2727,12 +2726,12 @@ DOMAIN-SUFFIX,ivy.pcauto.com.cn,REJECT
 DOMAIN-SUFFIX,ivy.pcbaby.com.cn,REJECT
 DOMAIN-SUFFIX,ivy.pchouse.com.cn,REJECT
 DOMAIN-SUFFIX,ivy.pclady.com.cn,REJECT
+# Optimizer: excluded reviewed scope entry at upstream line 2790; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2791; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2792; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2793; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2794; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2795; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2796; see build report.
 
 # > 淘宝
 # hostname = acs.m.taobao.com, guide-acs.m.taobao.com, poplayer.template.alibaba.com
@@ -2812,13 +2811,13 @@ DOMAIN,lf9-cdn-tos.bytegecko.com,REJECT
 DOMAIN,novel.pangolin-sdk-toutiao.com,REJECT
 
 # > 天天看看
+# Optimizer: excluded reviewed scope entry at upstream line 2891; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2892; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2893; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2894; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2895; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2896; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2897; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2898; see build report.
 
 # > 同盾
 DOMAIN-SUFFIX,fraudmetrix.cn,REJECT
@@ -2834,8 +2833,8 @@ DOMAIN-SUFFIX,ad.thsi.cn,REJECT
 
 # > 途虎养车
 # hostname = mkt-gateway.tuhu.cn, cl-gateway.tuhu.cn, gateway.tuhu.cn
+# Optimizer: excluded reviewed scope entry at upstream line 2913; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 2914; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 2915; see build report.
 
 # > 团油
 DOMAIN-KEYWORD,img1.czb365.com,REJECT
@@ -3142,7 +3141,7 @@ DOMAIN-SUFFIX,nc045x.corp.youdao.com,REJECT
 DOMAIN-SUFFIX,qt002x.corp.youdao.com,REJECT
 DOMAIN-SUFFIX,tb060x.corp.youdao.com,REJECT
 DOMAIN-SUFFIX,tb104x.corp.youdao.com,REJECT
-# Optimizer: excluded reviewed scope entry at upstream line 3237; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 3236; see build report.
 DOMAIN-SUFFIX,impservice.dictapp.youdao.com,REJECT
 DOMAIN-SUFFIX,impservice-test.dictapp.youdao.com,REJECT
 DOMAIN-SUFFIX,impservicetest.dictapp.youdao.com,REJECT
@@ -3167,9 +3166,9 @@ IP-CIDR,115.236.121.195/32,REJECT,no-resolve
 
 # > 唯品会
 # hostname = b.appsimg.com, mapi.appvipshop.com
+# Optimizer: excluded reviewed scope entry at upstream line 3268; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 3269; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 3270; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 3271; see build report.
 
 # > Waps（无线广告交易中心）
 DOMAIN-SUFFIX,waps.cn,REJECT
@@ -3493,8 +3492,8 @@ DOMAIN-SUFFIX,oppo.yidianzixun.com,REJECT
 DOMAIN-SUFFIX,s.yidianzixun.com,REJECT
 
 # > 艺龙
+# Optimizer: excluded reviewed scope entry at upstream line 3632; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 3633; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 3634; see build report.
 
 # > 易查
 DOMAIN-SUFFIX,yicha.cn,REJECT
@@ -3503,12 +3502,12 @@ DOMAIN-SUFFIX,yicha.cn,REJECT
 
 # > 易车
 # hostname = api.ycapp.yiche.com, cheyouapi.ycapp.yiche.com
+# Optimizer: excluded reviewed scope entry at upstream line 3642; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 3643; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 3644; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 3645; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 3646; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 3647; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 3648; see build report.
 
 # > 音悦Tai
 DOMAIN-SUFFIX,shop.yinyuetai.com,REJECT
@@ -3692,7 +3691,6 @@ DOMAIN,appcloud2.in.zhihu.com,REJECT
 DOMAIN,mqtt.zhihu.com,REJECT
 DOMAIN,sugar.zhihu.com,REJECT
 DOMAIN,crash2.zhihu.com,REJECT
-DOMAIN,118.89.204.198,REJECT
 IP-CIDR,118.89.204.198/32,REJECT,no-resolve
 IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,REJECT,no-resolve
 DOMAIN,zxid-m.mobileservice.cn,REJECT
@@ -3783,8 +3781,8 @@ DOMAIN-SUFFIX,xlog.snssdk.com,REJECT
 
 # > 作业帮
 # hostname = syh.zybang.com, www.zybang.com
-# Optimizer: excluded reviewed scope entry at upstream line 3940; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 3941; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 3938; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 3939; see build report.
 
 # > ZAKER新闻
 DOMAIN-SUFFIX,adm.myzaker.com,REJECT
@@ -4058,11 +4056,11 @@ http-response ^https:\/\/grpc\.biliapi\.net\/bilibili\.app\.(interface\.v1\.(Tee
 # > 菜鸟裹裹
 # hostname = cn-acs.m.cainiao.com, amdc.m.taobao.com
 # 支付宝-菜鸟
-# Optimizer: excluded reviewed scope entry at upstream line 4215; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4213; see build report.
 
 # > 曹操专车
 # hostname = ptmpcap.caocaokeji.cn, cap.caocaokeji.cn
-# Optimizer: excluded reviewed scope entry at upstream line 4219; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4217; see build report.
 
 # > 超级课程表
 # hostname = 182.92.244.70, ad.myfriday.cn
@@ -4100,7 +4098,7 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 大麦
 # hostname = acs.m.taobao.com, amdc.m.taobao.com
-# Optimizer: excluded reviewed scope entry at upstream line 4257; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4255; see build report.
 
 # > 大智慧
 # hostname = ssp.dzh.com.cn
@@ -4125,10 +4123,10 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 当当阅读
 # hostname = e.dangdang.com, api.dangdang.com, mapi.dangdang.com
+# Optimizer: excluded reviewed scope entry at upstream line 4280; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4281; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4282; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4283; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4284; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4285; see build report.
 
 # > 得物
 # hostname = app.dewu.com, cdn.poizon.com
@@ -4138,8 +4136,8 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 # > 嘀嗒出行
 # hostname = capis*.didapinche.com, adx-cn.anythinktech.com, www.didapinche.com
 # 小程序净化
-# Optimizer: excluded reviewed scope entry at upstream line 4295; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4296; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4293; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4294; see build report.
 
 # > 电视家
 # hostname = api.gaoqingdianshi.com, cdn.dianshihome.com
@@ -4157,11 +4155,11 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 # > 叮咚买菜
 # hostname = maicai.api.ddxq.mobi, gw.api.ddxq.mobi, user.api.ddxq.mobi
 # 开屏广告
-# Optimizer: excluded reviewed scope entry at upstream line 4314; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4312; see build report.
 # 首页弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 4316; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4314; see build report.
 # 我的页VIP栏净化
-# Optimizer: excluded reviewed scope entry at upstream line 4318; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4316; see build report.
 
 # > 盯盯拍
 # hostname = *.pglstatp-toutiao.com, api.htp.ad-scope.com.cn, appgw.ddpai.com, init.sms.mob.com, apphw.ddpai.com
@@ -4182,16 +4180,16 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 # > 斗鱼直播
 # hostname = daoyu.sdo.com, rtbapi.douyucdn.cn, staticlive.douyucdn.cn, capi.douyucdn.cn, douyucdn.cn
 ^https?:\/\/daoyu\.sdo\.com\/api\/userCommon\/getAppStartAd - reject
+# Optimizer: excluded reviewed scope entry at upstream line 4337; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4338; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4339; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4340; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4341; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4342; see build report.
 
 # > 豆瓣
 # hostname = api.douban.com
+# Optimizer: excluded reviewed scope entry at upstream line 4344; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4345; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4346; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4347; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4348; see build report.
 
 # > DLabel云标签
 # hostname = dudian-oss.oss-cn-shenzhen.aliyuncs.com, imagepc.ctaiot.com
@@ -4205,15 +4203,15 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 # > 饿了么
 # hostname = elemecdn.com, fuss10.elemecdn.com, cube.elemecdn.com, www1.elecfans.com, nr-op.elemecdn.com
 # 开屏广告
+# Optimizer: excluded reviewed scope entry at upstream line 4360; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4361; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4362; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4363; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4364; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4365; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4366; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4367; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4368; see build report.
 ^https?:\/\/www1\.elecfans\.com\/www\/delivery\/ - reject
-# Optimizer: excluded reviewed scope entry at upstream line 4370; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4368; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ F ✅ <<<<<<<<<<<<<<
@@ -4246,7 +4244,7 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 飞客茶馆
 # hostname = api.flydigi.com
-# Optimizer: excluded reviewed scope entry at upstream line 4403; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4401; see build report.
 
 # > 飞猫管家
 # hostname = app.flymodem.com.cn
@@ -4319,8 +4317,8 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 国美电器
 # hostname = prom.mobile.gome.com.cn
-# Optimizer: excluded reviewed scope entry at upstream line 4476; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4477; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4474; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4475; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ H ✅ <<<<<<<<<<<<<<
@@ -4332,7 +4330,7 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 # > 韩剧TV
 # hostname = gfp.veta.naver.com, api.hanju.koudaibaobao.com
 ^https?:\/\/gfp\.veta\.naver\.com\/adcall\? - reject
-# Optimizer: excluded reviewed scope entry at upstream line 4489; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4487; see build report.
 
 # > 杭州公交
 # hostname = m.ibuscloud.com
@@ -4354,8 +4352,8 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 好奇心日报
 # hostname = notch.qdaily.com, app3.qdaily.com
-# Optimizer: excluded reviewed scope entry at upstream line 4511; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4512; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4509; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4510; see build report.
 
 # > 好型体重秤
 # hostname = open.fitdays.cn
@@ -4363,7 +4361,7 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 盒马
 # hostname = acs.m.taobao.com, acs-m.freshippo.com
-# Optimizer: excluded reviewed scope entry at upstream line 4520; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4518; see build report.
 
 # > 横店电影小程序
 # hostname = api.hengdianfilm.com
@@ -4376,10 +4374,10 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 虎扑
 # hostname = games.mobileapi.hupu.com, du.hupucdn.com, i*.hoopchina.com.cn, goblin.hupu.com
+# Optimizer: excluded reviewed scope entry at upstream line 4531; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4532; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4533; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4534; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4535; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4536; see build report.
 
 # > 虎嗅
 # hostname = api-ad-product.huxiu.com
@@ -4387,8 +4385,8 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 虎牙直播
 # hostname = cdn.wup.huya.com, business.msstatic.com, cdnfile1.msstatic.com, live-ads.huya.com
-# Optimizer: excluded reviewed scope entry at upstream line 4544; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4545; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4542; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4543; see build report.
 
 # > 花生地铁
 # hostname = cmsapi.wifi8.com, cmsfile.wifi8.com
@@ -4423,13 +4421,13 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 驾考宝典
 # hostname = *.kakamobi.cn, smart.789.image.mucang.cn
-# Optimizer: excluded reviewed scope entry at upstream line 4580; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4578; see build report.
 
 # > 驾校一点通
 # hostname = richmanrules.ksedt.com, api.jxedt.com, richmanapi.jxedt.com
 # 开屏广告 感谢【jinlvei】分享
-# Optimizer: excluded reviewed scope entry at upstream line 4585; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4586; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4583; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4584; see build report.
 
 # > 建行生活
 # hostname = yunbusiness.ccb.com, g.alicdn.com, waimai-guide.ele.me
@@ -4448,8 +4446,8 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 金山词霸
 # hostname = dict-mobile.iciba.com, mobile-pic.cache.iciba.com, service.iciba.com, *.kingsoft-office-service.com
-# Optimizer: excluded reviewed scope entry at upstream line 4605; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4606; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4603; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4604; see build report.
 ^https?:\/\/.+?\.kingsoft-office-service\.com - reject
 
 # > 金十数据
@@ -4466,7 +4464,7 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 # hostname = m.360buyimg.com, api.m.jd.com, bdsp-x.jd.com, dsp-x.jd.com, ms.jr.jd.com, appconf.mail.163.com, support.you.163.com
 ^https?:\/\/ms\.jr\.jd\.com\/gw\/generic\/aladdin\/(new)?na\/m\/getLoadingPicture - reject
 ^https?:\/\/appconf\.mail\.163\.com\/mmad\/ - reject
-# Optimizer: excluded reviewed scope entry at upstream line 4623; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4621; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
@@ -4486,7 +4484,7 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 
 # > 快递100
 # hostname = p.kuaidi100.com, video-dsp.pddpic.com, t-dsp.pinduoduo.com, images.pinduoduo.com
-# Optimizer: excluded reviewed scope entry at upstream line 4643; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4641; see build report.
 ^https:\/\/video-dsp\.pddpic\.com\/market-dsp-video\/ - reject
 ^https:\/\/t-dsp\.pinduoduo\.com\/dspcb\/i\/mrk_union - reject
 ^https:\/\/images\.pinduoduo\.com\/mrk\/ - reject
@@ -4495,27 +4493,27 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 # > Keep
 # hostname = api.gotokeep.com, kad.gotokeep.com, static1.keepcdn.com
 # 屏蔽应用内弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 4652; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4650; see build report.
 # 屏蔽部分启动弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 4654; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4652; see build report.
 # 屏蔽开屏广告请求
-# Optimizer: excluded reviewed scope entry at upstream line 4656; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4654; see build report.
 # 屏蔽青少年弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 4658; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4656; see build report.
 # 屏蔽搜索栏自动填充词
-# Optimizer: excluded reviewed scope entry at upstream line 4660; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4658; see build report.
 # 屏蔽热词
-# Optimizer: excluded reviewed scope entry at upstream line 4662; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4660; see build report.
 # 屏蔽hotCourse
-# Optimizer: excluded reviewed scope entry at upstream line 4664; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4662; see build report.
 # 屏蔽adwebapp
-# Optimizer: excluded reviewed scope entry at upstream line 4666; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4664; see build report.
 # 屏蔽广告预加载
-# Optimizer: excluded reviewed scope entry at upstream line 4668; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4666; see build report.
 # 屏蔽adbox
-# Optimizer: excluded reviewed scope entry at upstream line 4670; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4668; see build report.
 # 屏蔽更新
-# Optimizer: excluded reviewed scope entry at upstream line 4672; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4670; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ L ✅ <<<<<<<<<<<<<<
@@ -4583,9 +4581,9 @@ https?:\/\/helper\.2bulu\.com\/(greenPea\/queryTasks|proSpecial\/allData|saveSpl
 
 # > 马蜂窝
 # hostname = mapi.mafengwo.cn
+# Optimizer: excluded reviewed scope entry at upstream line 4738; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4739; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4740; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4741; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4742; see build report.
 
 # > 埋堆堆
 # hostname = sfo.mddcloud.com.cn, mob.mddcloud.com.cn, toblog.ctobsnssdk.com, t-dsp.pinduoduo.com, mobads-pre-config.cdn.bcebos.com, sdk1xyajs.data.kuiniuca.com, conf-darwin.xycdn.com, *.ubixioe.com
@@ -4643,7 +4641,7 @@ https?:\/\/helper\.2bulu\.com\/(greenPea\/queryTasks|proSpecial\/allData|saveSpl
 
 # > MIX
 # hostname = dispatcher.camera360.com
-# Optimizer: excluded reviewed scope entry at upstream line 4800; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4798; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ N ✅ <<<<<<<<<<<<<<
@@ -4700,7 +4698,7 @@ https?:\/\/helper\.2bulu\.com\/(greenPea\/queryTasks|proSpecial\/allData|saveSpl
 ^http:\/\/54\.222\.159\.138:8053\/httpdns\/ - reject
 ^http:\/\/101\.42\.130\.147\/httpdns\/resolve\/ - reject
 # 主页实惠卡横幅
-# Optimizer: excluded reviewed scope entry at upstream line 4857; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4855; see build report.
 
 # > 浦发银行
 # hostname = lban.spdb.com.cn, wap.spdb.com.cn
@@ -4723,7 +4721,7 @@ https://access.mypikpak.com/access_controller/v1/area_accessible - reject
 ^https?:\/\/api-access\.pangolin-sdk-toutiao-b\.com\/api\/ad\/union\/sdk\/get_ads - reject
 ^https?:\/\/api-access\.(pangolin-sdk-toutiao|pangolin-sdk-toutiao1)\.com\/api\/ad - reject
 ^https?:\/\/dsp\-x\.jd\.com\/adx\/sdk - reject
-# Optimizer: excluded reviewed scope entry at upstream line 4880; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4878; see build report.
 ^https?:\/\/p1\-lm\.adukwai\.com\/bs2\/adUnionVideo - reject
 ^https?:\/\/lf\-cdn\-tos\.bytescm\.com\/obj\/static\/ad - reject
 
@@ -4733,11 +4731,11 @@ https://access.mypikpak.com/access_controller/v1/area_accessible - reject
 
 # > 起点读书
 # hostname = qidian.qpic.cn, mage.if.qidian.com, magev6.if.qidian.com
+# Optimizer: excluded reviewed scope entry at upstream line 4888; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4889; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4890; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4891; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 4892; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4893; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4894; see build report.
 
 # > 汽水音乐
 # hostname = webcast-open.douyin.com, beta-luna.douyin.com, ether-pack.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao?.com, sf*-fe-tos.pglstatp-toutiao.com, lf-cdn-tos.bytescm.com
@@ -4749,18 +4747,18 @@ https://access.mypikpak.com/access_controller/v1/area_accessible - reject
 
 # > 前程无忧 51Job
 # hostname = appapi.51job*.com, cupid.51job*.comhostname
-# Optimizer: excluded reviewed scope entry at upstream line 4906; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 4907; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4904; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4905; see build report.
 # 去广告 (需卸载App重装) img01.51jobcdn.com
-# Optimizer: excluded reviewed scope entry at upstream line 4909; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4907; see build report.
 # 开屏及营销广告
-# Optimizer: excluded reviewed scope entry at upstream line 4911; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4909; see build report.
 # 顶部弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 4913; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4911; see build report.
 # 首页右上角浮窗及右边浮标
-# Optimizer: excluded reviewed scope entry at upstream line 4915; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4913; see build report.
 # 弹窗广告
-# Optimizer: excluded reviewed scope entry at upstream line 4917; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4915; see build report.
 
 # > 亲宝宝
 # hostname = api.qbb6.com
@@ -4778,11 +4776,11 @@ https://access.mypikpak.com/access_controller/v1/area_accessible - reject
 
 # > 去哪儿
 # hostname = qde.qunar.com, homefront.qunar.com, client.qunar.com
-# Optimizer: excluded reviewed scope entry at upstream line 4935; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4933; see build report.
 
 # > 全家便利店
 # hostname = fmapp.chinafamilymart.com.cn
-# Optimizer: excluded reviewed scope entry at upstream line 4939; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4937; see build report.
 
 # > QQ浏览器
 # hostname = us.l.qq.com
@@ -4811,7 +4809,7 @@ https://access.mypikpak.com/access_controller/v1/area_accessible - reject
 # > 人人视频
 # hostname = api.rr.tv
 # RRTV_屏蔽軟件更新
-# Optimizer: excluded reviewed scope entry at upstream line 4968; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 4966; see build report.
 
 # > 日日煮
 # hostname = cms.daydaycook.com.cn, api.daydaycook.com.cn
@@ -4847,29 +4845,29 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 
 # > 首旅如家
 # hostname = app.homeinns.com
-# Optimizer: excluded reviewed scope entry at upstream line 5005; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5003; see build report.
 
 # > 首汽约车
 # hostname = gw-passenger.01zhuanche.com, img.yun.01zhuanche
-# Optimizer: excluded reviewed scope entry at upstream line 5009; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5010; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5007; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5008; see build report.
 
 # > 书旗小说
 # hostname = ut2.shuqistat.com, dsp.toutiao.com, sf3-be-pack.pglstatp-toutiao.com, api-access.pangolin-sdk-toutiao.com, sq.sljkj.com, ocean.shuqireader.com, img-tailor.11222.cn, message.shuqireader.com, feedback.uc.cn, *.shuqireader.com, 101.91.69.26
-# Optimizer: excluded reviewed scope entry at upstream line 5014; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5012; see build report.
 ^https?:\/\/dsp\.toutiao\.com\/api\/xunfei\/ads\/ - reject
 ^https?:\/\/sf3-be-pack\.pglstatp-toutiao\.com\/img\/ad\.union\.api - reject
 ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/.+ - reject
 ^https?:\/\/sq\.sljkj\.com\/api\/sdk\/ads2 - reject
-# Optimizer: excluded reviewed scope entry at upstream line 5019; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5020; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5017; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5018; see build report.
 ^https?:\/\/.+\.pglstatp-toutiao\.com - reject
+# Optimizer: excluded reviewed scope entry at upstream line 5020; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5021; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5022; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5023; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5024; see build report.
 ^https?:\/\/101\.91\.69\.26:8080\/.+ - reject
 ^https?:\/\/feedback\.uc\.cn\/feedback\/api\/get_unread_status - reject
-# Optimizer: excluded reviewed scope entry at upstream line 5027; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5025; see build report.
 
 # > 顺丰优选
 # hostname = mapi.sfbest.com
@@ -4887,31 +4885,31 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 
 # > 苏宁易购
 # hostname = mpcs.suning.com, image.suning.com, luckman.suning.com
-# Optimizer: excluded reviewed scope entry at upstream line 5045; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5043; see build report.
 
 # > Soul
 # hostname = 47.110.187.87, ssp.soulapp.cn, chat-live.soulapp.cn, api-chat.soulapp.cn, api-account.soulapp.cn, api-global.soulapp.me, api-a.soulapp.cn, api-pay.soulapp.cn, gateway-mobile-gray.soulapp.cn, post.soulapp.cn, api-user.soulapp.cn
 # 国际版Soul去广告
-# Optimizer: excluded reviewed scope entry at upstream line 5050; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5048; see build report.
 
 # > Spotify
 # hostname = *-spclient.spotify.com, spclient.wg.spotify.com
-# Optimizer: excluded reviewed scope entry at upstream line 5054; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5055; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5052; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5053; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<
 
 # > 太平洋电脑
 # hostname = mrobot.pconline.com.cn, mrobot.pcauto.com.cn, agent-count.pconline.com.cn
-# Optimizer: excluded reviewed scope entry at upstream line 5062; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5060; see build report.
 ^https?:\/\/mrobot\.(pcauto|pconline)\.com\.cn\/v\d\/ad\dp - reject
 ^https?:\/\/mrobot\.pcauto\.com\.cn\/xsp\/s\/auto\/info\/(ad|preload) - reject
 
 # > 淘票票
 # hostname = acs.m.taobao.com
 # 开屏广告
-# Optimizer: excluded reviewed scope entry at upstream line 5069; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5067; see build report.
 
 # > 淘淘阅读
 # hostname = bid.adview.cn
@@ -4954,7 +4952,7 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 # > 同程旅行
 # hostname = *.ly.com, *.17usoft.com, *.17u.cn, mobilehotelapi.elong.com, quic-tcmapi.elong.com
 # 开屏广告
-# Optimizer: excluded reviewed scope entry at upstream line 5112; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5110; see build report.
 
 # > 同花顺
 # hostname = adm.10jqka.com.cn, iphone.ac.qq.com, stat.10jqka.com.cn
@@ -4963,13 +4961,13 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 # > 途虎养车
 # hostname = mkt-gateway.tuhu.cn, cl-gateway.tuhu.cn, gateway.tuhu.cn
 # 包含途虎小程序和App净化
+# Optimizer: excluded reviewed scope entry at upstream line 5119; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5120; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5121; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5122; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5123; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5124; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5125; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5126; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5127; see build report.
 
 # > 途家民宿
 # hostname = client.tujia.com
@@ -5034,9 +5032,9 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 
 # > 网易严选
 # hostname = support.you.163.com, m.you.163.com, yanxuan.nosdn.127.net
+# Optimizer: excluded reviewed scope entry at upstream line 5190; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5191; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5192; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5193; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5194; see build report.
 
 # > 网易邮箱
 # hostname = *.music.126.net, img1.126.net, www.icourse163.org, nex.163.com, g1.163.com, client.mail.163.com, c.m.163.com, interface*.music.163.com
@@ -5059,8 +5057,8 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 
 # > 唯品会
 # hostname = b.appsimg.com, mapi.appvipshop.com
-# Optimizer: excluded reviewed scope entry at upstream line 5217; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5218; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5215; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5216; see build report.
 
 # > 蜗牛睡眠
 # hostname = snailsleep.net
@@ -5087,7 +5085,7 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 # > 厦门航空
 # hostname = mobileapi.xiamenair.com
 # 开屏广告
-# Optimizer: excluded reviewed scope entry at upstream line 5245; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5243; see build report.
 
 # > 西窗烛
 # hostname = lchttpapi.xczim.com
@@ -5141,7 +5139,7 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 # > 小兔充充
 # hostname = ad.xiaotucc.com, mapi.xiaotucc.com
 # 小程序净化
-# Optimizer: excluded reviewed scope entry at upstream line 5299; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5297; see build report.
 
 # > 小熊艺术
 # hostname = www.xiaoxiongmeishu.com
@@ -5154,29 +5152,29 @@ https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal - reject
 
 # > 晓晓优选
 # hostname = xxyx-client-api.xiaoxiaoyouxuan.com, statistic.live.126.net
+# Optimizer: excluded reviewed scope entry at upstream line 5310; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5311; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5312; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5313; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5314; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5315; see build report.
 # 弹窗广告
-# Optimizer: excluded reviewed scope entry at upstream line 5317; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5315; see build report.
 # 右下角的悬浮广告
-# Optimizer: excluded reviewed scope entry at upstream line 5319; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5320; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5317; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5318; see build report.
 # 禁止上报设备信息
 ^https?:\/\/statistic\.live\.126\.net\/statics\/report\/common\/form - reject
 
 # > 笑容加
 # hostname = myusmile.online, wemallh5.usmile.com, www.myusmile.online
 # 屏蔽固件更新
-# Optimizer: excluded reviewed scope entry at upstream line 5327; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5325; see build report.
 # 首页弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 5329; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5327; see build report.
 
 # > 携程
 # hostname = m.ctrip.com, ma-adx.ctrip.com, mbd.baidu.com
 # 开屏去广告
-# Optimizer: excluded reviewed scope entry at upstream line 5334; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5332; see build report.
 ^https?:\/\/mbd\.baidu\.com\/newspage\/api\/getmobads\?page\=landingshare - reject
 
 # > 新片场
@@ -5392,7 +5390,7 @@ http-response ^https?:\/\/adservice\.sigmob\.cn\/extconfig false true
 
 # > 叮咚买菜
 # hostname = maicai.api.ddxq.mobi, gw.api.ddxq.mobi, user.api.ddxq.mobi
-# Optimizer: excluded reviewed scope entry at upstream line 5550; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5548; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ E ✅ <<<<<<<<<<<<<<
@@ -5402,7 +5400,7 @@ http-response ^https?:\/\/adservice\.sigmob\.cn\/extconfig false true
 
 # > 飞客茶馆
 # hostname = api.flydigi.com
-# Optimizer: excluded reviewed scope entry at upstream line 5560; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5558; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ G ✅ <<<<<<<<<<<<<<
@@ -5435,11 +5433,13 @@ http-response ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_Smart
 
 # > 看东方（百视TV）
 # hostname = bp-api.bestv.com.cn, bp-api.bestv.cn
-# Optimizer: excluded reviewed scope entry at upstream line 5593; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5594; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5591; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5592; see build report.
 
 # > 快递100
 # hostname = p.kuaidi100.com, video-dsp.pddpic.com, t-dsp.pinduoduo.com, images.pinduoduo.com
+# Optimizer: excluded reviewed scope entry at upstream line 5596; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5597; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5598; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5599; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5600; see build report.
@@ -5453,8 +5453,6 @@ http-response ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_Smart
 # Optimizer: excluded reviewed scope entry at upstream line 5608; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5609; see build report.
 # Optimizer: excluded reviewed scope entry at upstream line 5610; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5611; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5612; see build report.
 
 # > 快手
 # hostname = az4-api.ksapisrv.com, az4-api-idc.ksapisrv.com, az2-api.ksapisrv.com, az2-api-idc.ksapisrv.com, apissl.gifshow.com, apissl.ksapisrv.com, az2-api-js.gifshow.com, az2-live.ksapisrv.com
@@ -5494,7 +5492,7 @@ http-response ^https?:\/\/mobile\.yangkeduo\.com\/proxy\/api\/api\/express\/post
 
 # > 朴朴超市
 # hostname = j1.pupuapi.com
-# Optimizer: excluded reviewed scope entry at upstream line 5652; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5650; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ Q ✅ <<<<<<<<<<<<<<
@@ -5632,8 +5630,8 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 # > 转转
 # hostname = app.zhuanzhuan.com
-# Optimizer: excluded reviewed scope entry at upstream line 5790; see build report.
-# Optimizer: excluded reviewed scope entry at upstream line 5791; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5788; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5789; see build report.
 
 
 
@@ -5692,7 +5690,7 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 ^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.etao\.noah\.query\/.+tao_splash data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
-# Optimizer: excluded reviewed scope entry at upstream line 5850; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5848; see build report.
 
 ^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.o2o\.ad\.gateway\.get data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
@@ -5702,15 +5700,15 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 ^https:\/\/heic\.alicdn\.com\/imgextra\/i\d\/\d*\/?[\w!]+-\d-(octopus|tps-1125-1602|tps-1080-1920)\.(jp|pn)g_(1\d{3}|9\d{2})x(1\d{3}|9\d{2})q[59]0 data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
-# Optimizer: excluded reviewed scope entry at upstream line 5860; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5858; see build report.
 
 ^https:\/\/guide-acs\.m\.taobao\.com\/gw\/mtop\.taobao\.(volvo\.secondfloor\.getconfig|wireless\.home\.newface\.awesome\.get) data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 # > 阿里云盘
 # hostname = api.alipan.com, member.alipan.com
-# Optimizer: excluded reviewed scope entry at upstream line 5866; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5864; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 5868; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 5866; see build report.
 
 # > 爱美剧
 # hostname = api.bjxkhc.com
@@ -5952,6 +5950,8 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 # > 菜鸟裹裹
 # hostname = cn-acs.m.cainiao.com, amdc.m.taobao.com
 # 首页 好物推荐,商品推广,底部标签页,快递详情页,问卷调查,主页图标
+# Optimizer: excluded reviewed scope entry at upstream line 6108; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 6110; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6112; see build report.
@@ -5962,18 +5962,16 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 # Optimizer: excluded reviewed scope entry at upstream line 6118; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6120; see build report.
-
 # 发现页 数字角标 裹裹券
+# Optimizer: excluded reviewed scope entry at upstream line 6121; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 6123; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6125; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6127; see build report.
-
 # > 曹操专车
 # hostname = ptmpcap.caocaokeji.cn, cap.caocaokeji.cn
-# Optimizer: excluded reviewed scope entry at upstream line 6131; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6129; see build report.
 
 # > 超级课程表
 # hostname = 182.92.244.70, ad.myfriday.cn
@@ -6019,7 +6017,7 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 # > 大麦
 # hostname = acs.m.taobao.com, amdc.m.taobao.com
-# Optimizer: excluded reviewed scope entry at upstream line 6177; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6175; see build report.
 
 # > 大师兄
 # hostname = sdk.alibaba.com.ailbaba.me, adservice.sigmob.cn
@@ -6089,9 +6087,9 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 # hostname = capis*.didapinche.com, adx-cn.anythinktech.com, www.didapinche.com
 ^https?:\/\/adx-cn\.anythinktech\.com\/bid data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
-# Optimizer: excluded reviewed scope entry at upstream line 6247; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6245; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6249; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6247; see build report.
 
 # > 电E宝
 # hostname = app.95598pay.com
@@ -6106,19 +6104,19 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 # > 叮咚买菜
 # hostname = maicai.api.ddxq.mobi, gw.api.ddxq.mobi, user.api.ddxq.mobi
 # VIP开通弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 6264; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6262; see build report.
 
 # 我的页弹窗(暂未启用)
-# Optimizer: excluded reviewed scope entry at upstream line 6267; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6265; see build report.
 
 # 我的页-猜你喜欢
-# Optimizer: excluded reviewed scope entry at upstream line 6270; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6268; see build report.
 
 # 购物车顶部VIP横条
-# Optimizer: excluded reviewed scope entry at upstream line 6273; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6271; see build report.
 
 # 购物车-猜你喜欢
-# Optimizer: excluded reviewed scope entry at upstream line 6276; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6274; see build report.
 
 # > 盯盯拍
 # hostname = *.pglstatp-toutiao.com, api.htp.ad-scope.com.cn, appgw.ddpai.com, init.sms.mob.com, apphw.ddpai.com
@@ -6138,7 +6136,7 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 # > 动画疯
 # hostname = api.gamer.com.tw
-# Optimizer: excluded reviewed scope entry at upstream line 6296; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6294; see build report.
 
 # > 动卡空间
 # hostname = ump.sz.creditcard.ecitic.com, m.creditcard.ecitic.com
@@ -6149,6 +6147,8 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 # > 斗鱼直播
 # hostname = daoyu.sdo.com, rtbapi.douyucdn.cn, staticlive.douyucdn.cn, capi.douyucdn.cn, douyucdn.cn
+# Optimizer: excluded reviewed scope entry at upstream line 6305; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 6307; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6309; see build report.
@@ -6157,21 +6157,19 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 # Optimizer: excluded reviewed scope entry at upstream line 6313; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6315; see build report.
-
 # > 豆瓣
 # hostname = api.douban.com
 # 如开启可自行添加主机名 img*.douban.com, frodo.douban.com, erebor.douban.com
-# Optimizer: excluded reviewed scope entry at upstream line 6320; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6318; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6322; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6320; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ E ✅ <<<<<<<<<<<<<<
 
 # > 饿了么
 # hostname = elemecdn.com, fuss10.elemecdn.com, cube.elemecdn.com, www1.elecfans.com, nr-op.elemecdn.com
-# Optimizer: excluded reviewed scope entry at upstream line 6329; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6327; see build report.
 
 # > e充电
 # hostname = cdn-evone-ceph.echargenet.com
@@ -6201,11 +6199,11 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 # > 飞客茶馆
 # hostname = api.flydigi.com
+# Optimizer: excluded reviewed scope entry at upstream line 6357; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 6359; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6361; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 6363; see build report.
 
 # 开屏 需要卸载重装
 ^https:\/\/api\.flydigi\.com\/android\/v2\/ad data-type=text data="{}" status-code=200 header="Content-Type:application/json"
@@ -6371,6 +6369,8 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 
 # > 盒马
 # hostname = acs.m.taobao.com, acs-m.freshippo.com
+# Optimizer: excluded reviewed scope entry at upstream line 6527; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 6529; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6531; see build report.
@@ -6378,8 +6378,6 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 # Optimizer: excluded reviewed scope entry at upstream line 6533; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6535; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 6537; see build report.
 
 # > 横店电影小程序
 # hostname = api.hengdianfilm.com
@@ -6391,19 +6389,19 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 
 # > 虎扑
 # hostname = games.mobileapi.hupu.com, du.hupucdn.com, i*.hoopchina.com.cn, goblin.hupu.com
-# Optimizer: excluded reviewed scope entry at upstream line 6549; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6547; see build report.
 
 ^https?:\/\/du\.hupucdn\.com\/\w+h\d{4} data-type=tiny-gif status-code=200
 
-# Optimizer: excluded reviewed scope entry at upstream line 6553; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6551; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6555; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6553; see build report.
 
 # > 虎牙直播
 # hostname = cdn.wup.huya.com, business.msstatic.com, cdnfile1.msstatic.com, live-ads.huya.com
-# Optimizer: excluded reviewed scope entry at upstream line 6559; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6557; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6561; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6559; see build report.
 
 # > 花生地铁
 # hostname = cmsapi.wifi8.com, cmsfile.wifi8.com
@@ -6476,17 +6474,17 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 
 # > 驾考宝典
 # hostname = *.kakamobi.cn, smart.789.image.mucang.cn
-# Optimizer: excluded reviewed scope entry at upstream line 6634; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6632; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6636; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6634; see build report.
 
 # > 驾校一点通
 # hostname = richmanrules.ksedt.com, api.jxedt.com, richmanapi.jxedt.com
+# Optimizer: excluded reviewed scope entry at upstream line 6638; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 6640; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6642; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 6644; see build report.
 
 # > 简讯
 # hostname = api.tipsoon.com
@@ -6520,7 +6518,7 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 
 # > 金山词霸
 # hostname = dict-mobile.iciba.com, mobile-pic.cache.iciba.com, service.iciba.com, *.kingsoft-office-service.com
-# Optimizer: excluded reviewed scope entry at upstream line 6678; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6676; see build report.
 
 ^https?:\/\/\w+?\.kingsoft-office-service\.com\/ad data-type=text data=" " status-code=200
 
@@ -6556,7 +6554,7 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 # > 看东方（百视TV）
 # hostname = bp-api.bestv.com.cn, bp-api.bestv.cn
 # 开屏广告 感谢【树先生】分享
-# Optimizer: excluded reviewed scope entry at upstream line 6714; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6712; see build report.
 
 # > 肯德基
 # hostname = res.kfc.com.cn
@@ -6571,17 +6569,17 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 # > 酷我音乐
 # hostname = audiobookpay.kuwo.cn, mgxhtj.kuwo.cn, nmobi.kuwo.cn, searchrecterm.kuwo.cn, musicpay.kuwo.cn, vip1.kuwo.cn
 # 广告
-# Optimizer: excluded reviewed scope entry at upstream line 6729; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6727; see build report.
 
 # > 快递100
 # hostname = p.kuaidi100.com, video-dsp.pddpic.com, t-dsp.pinduoduo.com, images.pinduoduo.com
+# Optimizer: excluded reviewed scope entry at upstream line 6731; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 6733; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6735; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6737; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 6739; see build report.
 
 # > 快看
 # hostname = api.kkmh.com
@@ -6659,7 +6657,7 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 
 # > 旅途随身听
 # hostname = www.1314zhilv.com
-# Optimizer: excluded reviewed scope entry at upstream line 6817; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6815; see build report.
 
 # > 罗森点点
 # hostname = plt.yorentown.com, lawsonapi.yorentown.com
@@ -6730,9 +6728,9 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 
 # > 马蜂窝
 # hostname = mapi.mafengwo.cn
-# Optimizer: excluded reviewed scope entry at upstream line 6888; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6886; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6890; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6888; see build report.
 
 # > 马卡龙玩图
 # hostname = app.api.versa-ai.com, static01.versa-ai.com
@@ -6742,13 +6740,13 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 
 # > 埋堆堆
 # hostname = sfo.mddcloud.com.cn, mob.mddcloud.com.cn, toblog.ctobsnssdk.com, t-dsp.pinduoduo.com, mobads-pre-config.cdn.bcebos.com, sdk1xyajs.data.kuiniuca.com, conf-darwin.xycdn.com, *.ubixioe.com
-# Optimizer: excluded reviewed scope entry at upstream line 6900; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6898; see build report.
 
 ^https?:\/\/t-dsp\.pinduoduo\.com data-type=text data=" " status-code=200
 
 ^https?:\/\/mobads-pre-config\.cdn\.bcebos\.com\/preload\.php data-type=text data=" " status-code=200
 
-# Optimizer: excluded reviewed scope entry at upstream line 6906; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6904; see build report.
 
 ^https?:\/\/toblog\.ctobsnssdk\.com data-type=text data=" " status-code=200
 
@@ -6767,13 +6765,13 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 # > 脉脉
 # hostname = open.taou.com, h3.open.taou.com
 # 开屏广告、职位页面横幅
-# Optimizer: excluded reviewed scope entry at upstream line 6925; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6923; see build report.
 
 # 赠送礼物 横幅
-# Optimizer: excluded reviewed scope entry at upstream line 6928; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6926; see build report.
 
 # 帖子文末推广卡片
-# Optimizer: excluded reviewed scope entry at upstream line 6931; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6929; see build report.
 
 # > 芒果TV
 # hostname = *.mgtv.com
@@ -6781,23 +6779,23 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 ^https?:\/\/[\d\.]+\/odin\/c1\/(channel\/ads|skin\/config)\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 # 底部tab红点
-# Optimizer: excluded reviewed scope entry at upstream line 6939; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6937; see build report.
 
 # 播放器界面
-# Optimizer: excluded reviewed scope entry at upstream line 6942; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6940; see build report.
 
 # 升级弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 6945; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6943; see build report.
 
 # 搜索框填充词
-# Optimizer: excluded reviewed scope entry at upstream line 6948; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6946; see build report.
 
 # > 猫眼
 # hostname = p0.pipi.cn
 # 开屏广告
-# Optimizer: excluded reviewed scope entry at upstream line 6953; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6951; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6955; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6953; see build report.
 
 # > 每日精选
 http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-code=200 header="Content-Type:application/json"
@@ -6832,6 +6830,8 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-
 
 # > 咪咕视频
 # hostname = ggc.miguvideo.com, public-deliver9.miguvideo.com, display*-sc.miguvideo.com, recommend-dy.miguvideo.com, app-sc.miguvideo.com, common-sc.miguvideo.com, ggx*.miguvideo.com, ggic*.miguvideo.com
+# Optimizer: excluded reviewed scope entry at upstream line 6988; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 6990; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 6992; see build report.
@@ -6840,12 +6840,10 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-
 
 # Optimizer: excluded reviewed scope entry at upstream line 6996; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 6998; see build report.
-
 #^https?:\/\/display-sc\.miguvideo\.com\/display\/v3\/static\/PERSONAL_CENTER\/ reject-dict
-# Optimizer: excluded reviewed scope entry at upstream line 7001; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 6999; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7003; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7001; see build report.
 
 # > 米家
 # hostname = home.mi.com
@@ -6877,7 +6875,7 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-
 # > 南方航空
 # hostname = 3g.csair.com
 # 弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 7035; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7033; see build report.
 
 # > 宁聚
 # hostname = api.nj.nbtv.cn
@@ -6896,9 +6894,9 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-
 
 # > 牛听听
 # hostname = gateway.benewtech.cn, ntt-app.benewtech.cn
-# Optimizer: excluded reviewed scope entry at upstream line 7054; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7052; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7056; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7054; see build report.
 
 # > 农业银行
 # hostname = midc.cdn-static.abchina.com.cn, enjoy.cdn-static.abchina.com
@@ -6964,19 +6962,19 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-
 # > 朴朴超市
 # hostname = j1.pupuapi.com
 # 搜索框页面热榜
-# Optimizer: excluded reviewed scope entry at upstream line 7122; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7120; see build report.
 
 # 朴朴超市订单待收货页右下角悬浮广告
-# Optimizer: excluded reviewed scope entry at upstream line 7125; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7123; see build report.
 
 # 购物车页去换购推荐
-# Optimizer: excluded reviewed scope entry at upstream line 7128; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7126; see build report.
 
 # 各种页面的商品推荐
-# Optimizer: excluded reviewed scope entry at upstream line 7131; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7129; see build report.
 
 # 个人主页会员标识
-# Optimizer: excluded reviewed scope entry at upstream line 7134; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7132; see build report.
 
 # > 浦大喜奔
 # hostname = image.spdbccc.com.cn
@@ -6992,29 +6990,29 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-
 
 # > 起点读书
 # hostname = qidian.qpic.cn, mage.if.qidian.com, magev6.if.qidian.com
+# Optimizer: excluded reviewed scope entry at upstream line 7148; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 7150; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7152; see build report.
-
 # 起点读书投票、章末免费领取章节卡等
+# Optimizer: excluded reviewed scope entry at upstream line 7153; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 7155; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7157; see build report.
-
 # 我的界面内测推广
-# Optimizer: excluded reviewed scope entry at upstream line 7160; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7158; see build report.
 
 # 书架置顶推广(保留签到移除花哨背景)
-# Optimizer: excluded reviewed scope entry at upstream line 7163; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7161; see build report.
 
 # 发现上面的图标屏蔽
-# Optimizer: excluded reviewed scope entry at upstream line 7166; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7164; see build report.
 
 # > 汽车之家
 # hostname = adproxy.autohome.com.cn, app2.autoimg.cn
-# Optimizer: excluded reviewed scope entry at upstream line 7170; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7168; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7172; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7170; see build report.
 
 # > 汽水音乐
 # hostname = webcast-open.douyin.com, beta-luna.douyin.com, ether-pack.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao?.com, sf*-fe-tos.pglstatp-toutiao.com, lf-cdn-tos.bytescm.com
@@ -7027,12 +7025,12 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-
 # > 前程无忧 51Job
 # hostname = appapi.51job*.com, cupid.51job*.comhostname
 # 屏蔽更新
+# Optimizer: excluded reviewed scope entry at upstream line 7183; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 7185; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7187; see build report.
-
 # 底栏中央活动标
-# Optimizer: excluded reviewed scope entry at upstream line 7190; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7188; see build report.
 
 # > 穷游
 # hostname = open.qyer.com, media.qyer.com
@@ -7040,10 +7038,10 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad data-type=text data="{}" status-
 
 # > 去哪儿
 # hostname = qde.qunar.com, homefront.qunar.com, client.qunar.com
-# Optimizer: excluded reviewed scope entry at upstream line 7198; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7196; see build report.
 
 # 开屏广告
-# Optimizer: excluded reviewed scope entry at upstream line 7201; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7199; see build report.
 
 # > 全民K歌
 # hostname = y.gtimg.cn
@@ -7086,7 +7084,7 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # > 人人视频
 # hostname = api.rr.tv
 # RRTV_屏蔽限時彈窗
-# Optimizer: excluded reviewed scope entry at upstream line 7239; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7237; see build report.
 
 # > 日产智联
 # hostname = oneapph5.dongfeng-nissan.com.cn
@@ -7096,7 +7094,7 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # > 日淘任意门
 # hostname = app.meruki.cn
 # 开屏广告 感谢【Ava阿檬】分享
-# Optimizer: excluded reviewed scope entry at upstream line 7249; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7247; see build report.
 
 # > 瑞幸咖啡
 # hostname = capi.lkcoffee.com, ecapi.lkcoffee.com, m.lkcoffee.com, img0*.luckincoffeecdn.com
@@ -7175,23 +7173,25 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 # > 首汽约车
 # hostname = gw-passenger.01zhuanche.com, img.yun.01zhuanche
-# Optimizer: excluded reviewed scope entry at upstream line 7328; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7326; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7330; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7328; see build report.
 
 # > 顺丰快递
 # hostname = ccsp-egmas.sf-express.com, ucmp.sf-express.com
 # APP净化 感谢【怎么肥事】分享
+# Optimizer: excluded reviewed scope entry at upstream line 7333; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 7335; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 7337; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 7339; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7341; see build report.
-
 # > 顺丰快递小程序
 # hostname = mcs-mimp-web.sf-express.com, ucmp.sf-express.com
+# Optimizer: excluded reviewed scope entry at upstream line 7343; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 7345; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 7347; see build report.
@@ -7199,8 +7199,6 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # Optimizer: excluded reviewed scope entry at upstream line 7349; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 7351; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 7353; see build report.
 
 # > 四季線上影視
 # hostname = service.4gtv.tv
@@ -7254,10 +7252,10 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 # > 苏宁易购
 # hostname = mpcs.suning.com, image.suning.com, luckman.suning.com
-# Optimizer: excluded reviewed scope entry at upstream line 7407; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7405; see build report.
 
 # 新人专享弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 7410; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7408; see build report.
 
 # > 苏周到
 # hostname = szdmobile.suzhou.gov.cn
@@ -7282,28 +7280,28 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # > Soul
 # hostname = 47.110.187.87, ssp.soulapp.cn, chat-live.soulapp.cn, api-chat.soulapp.cn, api-account.soulapp.cn, api-global.soulapp.me, api-a.soulapp.cn, api-pay.soulapp.cn, gateway-mobile-gray.soulapp.cn, post.soulapp.cn, api-user.soulapp.cn
 # 信息流，帖子详情页等各种广告
+# Optimizer: excluded reviewed scope entry at upstream line 7433; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 7435; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 7437; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 7439; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7441; see build report.
-
 # > Spotify
 # hostname = *-spclient.spotify.com, spclient.wg.spotify.com
-# Optimizer: excluded reviewed scope entry at upstream line 7445; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7443; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<
 
 # > 太平洋电脑
 # hostname = mrobot.pconline.com.cn, mrobot.pcauto.com.cn, agent-count.pconline.com.cn
-# Optimizer: excluded reviewed scope entry at upstream line 7452; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7450; see build report.
 
 # > 太平洋知科技
 # hostname = mrobot.pconline.com.cn
-# Optimizer: excluded reviewed scope entry at upstream line 7456; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7454; see build report.
 
 # > 淘宝
 # hostname = acs.m.taobao.com, guide-acs.m.taobao.com, poplayer.template.alibaba.com
@@ -7315,7 +7313,7 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 ^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.etao\.noah\.query\/.+tao_splash data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
-# Optimizer: excluded reviewed scope entry at upstream line 7468; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7466; see build report.
 
 ^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.o2o\.ad\.gateway\.get data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
@@ -7381,19 +7379,19 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 # > 同程旅行
 # hostname = *.ly.com, *.17usoft.com, *.17u.cn, mobilehotelapi.elong.com, quic-tcmapi.elong.com
+# Optimizer: excluded reviewed scope entry at upstream line 7532; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 7534; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 7536; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 7538; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 7540; see build report.
-
 # 景点界面轮播图和右下角悬浮窗
-# Optimizer: excluded reviewed scope entry at upstream line 7543; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7541; see build report.
 
 # 租车界面 广告
-# Optimizer: excluded reviewed scope entry at upstream line 7546; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7544; see build report.
 
 # 酒店界面广告
 ^https:\/\/mobilehotelapi\.elong\.com\/appHotel\/adx\/advert\/getAdvert data-type=text data="{}" status-code=200 header="Content-Type:application/json"
@@ -7407,7 +7405,7 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 # > 途虎养车
 # hostname = mkt-gateway.tuhu.cn, cl-gateway.tuhu.cn, gateway.tuhu.cn
-# Optimizer: excluded reviewed scope entry at upstream line 7560; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7558; see build report.
 
 # > 途家民宿
 # hostname = client.tujia.com
@@ -7416,7 +7414,7 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 # > 途牛
 # hostname = m.tuniu.com
-# Optimizer: excluded reviewed scope entry at upstream line 7569; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7567; see build report.
 
 # > 推栏
 # hostname = m.pvp.xoyo.com
@@ -7521,7 +7519,7 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # > 网易有道词典
 # hostname = dict.youdao.com, api-overmind.youdao.com, cdke.youdao.com, dictvip-business.youdao.com, dsp-impr2.youdao.com, impservice.dictapp.youdao.com, oral.youdao.com, oimage*.ydstatic.com
 # 翻译广告
-# Optimizer: excluded reviewed scope entry at upstream line 7674; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7672; see build report.
 
 # 首次查词弹窗
 ^https?:\/\/api-overmind\.youdao\.com\/openapi\/get\/luna\/dict\/dict-mobile\/prod\/dictCommonConfig data-type=text data="{}" status-code=200 header="Content-Type:application/json"
@@ -7530,13 +7528,13 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 ^https?:\/\/cdke\.youdao\.com\/course3\/recommend\/dict\/startup data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 # 搜索预想
-# Optimizer: excluded reviewed scope entry at upstream line 7683; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7681; see build report.
 
 # 会员优惠券弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 7686; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7684; see build report.
 
 # 首页左上角福利中心
-# Optimizer: excluded reviewed scope entry at upstream line 7689; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7687; see build report.
 
 # 会员界面横幅广告
 ^https?:\/\/dictvip-business\.youdao\.com\/home\/ad data-type=text data="{}" status-code=200 header="Content-Type:application/json"
@@ -7575,13 +7573,13 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 # > 唯品会
 # hostname = b.appsimg.com, mapi.appvipshop.com
-# Optimizer: excluded reviewed scope entry at upstream line 7733; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7731; see build report.
 
 # APP+小程序弹窗广告
-# Optimizer: excluded reviewed scope entry at upstream line 7736; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7734; see build report.
 
 # 右下角悬浮窗，需手动关闭广告一次
-# Optimizer: excluded reviewed scope entry at upstream line 7739; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7737; see build report.
 
 # > 我爱卡社区管家
 # hostname = api.51credit.com
@@ -7752,16 +7750,16 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # > 小芒
 # hostname = mgesq.api.mgtv.com, *.hitv.com
 # 我的页面-猜你喜欢
-# Optimizer: excluded reviewed scope entry at upstream line 7910; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7908; see build report.
 
 # 我的页面-
-# Optimizer: excluded reviewed scope entry at upstream line 7913; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7911; see build report.
 
 # 搜索排行榜单
-# Optimizer: excluded reviewed scope entry at upstream line 7916; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7914; see build report.
 
 # 底部按钮、我的页面左上角
-# Optimizer: excluded reviewed scope entry at upstream line 7919; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7917; see build report.
 
 # > 小米打印
 # hostname = api-miprint.hannto.com, api.indeedpower.com
@@ -7828,18 +7826,18 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # > 笑容加
 # hostname = myusmile.online, wemallh5.usmile.com, www.myusmile.online
 # 屏蔽更新提示
-# Optimizer: excluded reviewed scope entry at upstream line 7986; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7984; see build report.
 
 # 商城页弹窗
-# Optimizer: excluded reviewed scope entry at upstream line 7989; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7987; see build report.
 
 # > 携程
 # hostname = m.ctrip.com, ma-adx.ctrip.com, mbd.baidu.com
 # 更新弹窗 APP降级8.40.0版本搭配去开屏广告规则，目前没有出现MITM失败等其他问题 如开启可自行添加主机名 m.ctrip.com
-# Optimizer: excluded reviewed scope entry at upstream line 7994; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7992; see build report.
 
 # 8.47.0以上版本会有部分图片加载不出来
-# Optimizer: excluded reviewed scope entry at upstream line 7997; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 7995; see build report.
 
 # > 心悦俱乐部
 # hostname = bgw.xinyue.qq.com
@@ -7915,7 +7913,7 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 # > 亚朵开屏
 # hostname = api2.yaduo.com
-# Optimizer: excluded reviewed scope entry at upstream line 8073; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8071; see build report.
 
 # > 央视频
 # hostname = cdn.cmgadx.com
@@ -7938,15 +7936,15 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 
 # > 艺龙旅行网
 # hostname = mobile-api2011.elong.com, webboot.zhangyue.com, saad.ms.zhangyue.net
-# Optimizer: excluded reviewed scope entry at upstream line 8096; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8094; see build report.
 
 # > 易车
 # hostname = api.ycapp.yiche.com, cheyouapi.ycapp.yiche.com
+# Optimizer: excluded reviewed scope entry at upstream line 8098; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8100; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8102; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 8104; see build report.
 
 # > 易捷加油
 # hostname = a.sinopecsales.com, ocrifs.ejoy.sinopec.com
@@ -8005,6 +8003,8 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # > 悠洗APP
 # hostname = api.ulife.group
 # 净化 感谢【TEXAS】分享
+# Optimizer: excluded reviewed scope entry at upstream line 8161; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8163; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8165; see build report.
@@ -8012,8 +8012,6 @@ https?:\/\/(ipv4|interface\d?)\.music\.163.com\/e?api\/ad data-type=text data="{
 # Optimizer: excluded reviewed scope entry at upstream line 8167; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8169; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 8171; see build report.
 
 # > 邮储银行
 # hostname = static.psbc.com, mcc.psbc.com, static.mobile-bank.psbc.com, d.psbc.com
@@ -8051,7 +8049,7 @@ https://.+\.gamersky.com/v1/statisticAd data-type=text data="{}" status-code=200
 
 # > 猿辅导
 # hostname = xyst.yuanfudao.com
-# Optimizer: excluded reviewed scope entry at upstream line 8209; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8207; see build report.
 
 # > 云快充
 # hostname = gw3.ykccn.com
@@ -8092,7 +8090,7 @@ https://.+\.gamersky.com/v1/statisticAd data-type=text data="{}" status-code=200
 # > 掌上公交
 # hostname = quanguo.mygolbs.com, wx.mygolbs.com
 # 我的横幅广告
-# Optimizer: excluded reviewed scope entry at upstream line 8250; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8248; see build report.
 
 # > 掌上鹿城
 # hostname = vapp.tmuyun.com
@@ -8116,13 +8114,13 @@ https://.+\.gamersky.com/v1/statisticAd data-type=text data="{}" status-code=200
 
 # > 掌阅
 # hostname = ih2.ireader.com, book.img.ireader.com
+# Optimizer: excluded reviewed scope entry at upstream line 8272; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8274; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8276; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8278; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 8280; see build report.
 
 # > 招财猫直聘
 # hostname = beehiveapi.58.com
@@ -8180,12 +8178,12 @@ https://.+\.gamersky.com/v1/statisticAd data-type=text data="{}" status-code=200
 # > 职工普惠
 # hostname = preprod.cdzghome.com
 # 需卸载重装 感谢【zyu0090】分享
-# Optimizer: excluded reviewed scope entry at upstream line 8338; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8336; see build report.
 
 # > 智行APP
 # hostname = m.ctrip.com
 # 开屏广告 影响携程部分功能正常运行，携程8.40.0以下的版本不受影响。如开启可自行添加主机名
-# Optimizer: excluded reviewed scope entry at upstream line 8343; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8341; see build report.
 
 # > 中关村在线
 # hostname = apicloud.zol.com.cn
@@ -8310,14 +8308,14 @@ https://.+\.gamersky.com/v1/statisticAd data-type=text data="{}" status-code=200
 
 # > 转转
 # hostname = app.zhuanzhuan.com
+# Optimizer: excluded reviewed scope entry at upstream line 8466; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8468; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8470; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8472; see build report.
-
 # 转转右下角悬浮广告
-# Optimizer: excluded reviewed scope entry at upstream line 8475; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8473; see build report.
 
 # > 追书神器
 # hostname = adx-cn.anythinktech.com
@@ -8344,7 +8342,7 @@ https://.+\.gamersky.com/v1/statisticAd data-type=text data="{}" status-code=200
 
 # > 作业帮
 # hostname = syh.zybang.com, www.zybang.com
-# Optimizer: excluded reviewed scope entry at upstream line 8502; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8500; see build report.
 
 
 
@@ -8383,7 +8381,7 @@ https://.+\.gamersky.com/v1/statisticAd data-type=text data="{}" status-code=200
 
 # > 阿里巴巴
 # hostname = acs.m.taobao.com, heic.alicdn.com, guide-acs.m.taobao.com, poplayer.template.alibaba.com
-# Optimizer: excluded reviewed scope entry at upstream line 8541; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8539; see build report.
 
 阿里巴巴广告__12193752dd6b = type=http-response, pattern=^https:\/\/guide-acs\.m\.taobao\.com\/gw\/mtop\.taobao\.(cloudvideo\.video\.query|wireless\.home\.splash\.awesome\.get), script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/myBlockAds.js, requires-body=true, timeout=60
 
@@ -8391,9 +8389,9 @@ myBlockAds = type=http-response, pattern=^https:\/\/poplayer\.template\.alibaba\
 
 # > 阿里云盘
 # hostname = api.alipan.com, member.alipan.com
-# Optimizer: excluded reviewed scope entry at upstream line 8549; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8547; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8551; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8549; see build report.
 
 # > 爱奇艺
 # hostname = -i.vip.iqiyi.com, *.iqiyi.com
@@ -8442,9 +8440,9 @@ myBlockAds = type=http-response, pattern=^https:\/\/poplayer\.template\.alibaba\
 
 # > 百度贴吧
 # hostname = tiebac.baidu.com
-# Optimizer: excluded reviewed scope entry at upstream line 8600; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8598; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8602; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8600; see build report.
 
 # > 薄荷健康
 # hostname = api.boohee.com, bohe.sfo-tx-shanghai-01.saas.sensorsdata.cn, lego.boohee.com, status.boohee.com
@@ -8493,12 +8491,12 @@ blued登录后个人界面广告 = type=http-response, pattern=^https?:\/\/socia
 # hostname = cn-acs.m.cainiao.com, amdc.m.taobao.com
 
 
+# Optimizer: excluded reviewed scope entry at upstream line 8649; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8651; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8653; see build report.
-
 # 消息中心
-# Optimizer: excluded reviewed scope entry at upstream line 8656; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8654; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ D ✅ <<<<<<<<<<<<<<
@@ -8541,18 +8539,18 @@ blued登录后个人界面广告 = type=http-response, pattern=^https?:\/\/socia
 # > 叮咚买菜
 # hostname = maicai.api.ddxq.mobi, gw.api.ddxq.mobi, user.api.ddxq.mobi
 # 开屏广告及首页推荐流及底部状态栏优化
-# Optimizer: excluded reviewed scope entry at upstream line 8699; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8697; see build report.
 
 # 右下角AI
-# Optimizer: excluded reviewed scope entry at upstream line 8702; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8700; see build report.
 
 # 我的页净化
-# Optimizer: excluded reviewed scope entry at upstream line 8705; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8703; see build report.
 
 # > 动画疯
 # hostname = api.gamer.com.tw
 # (黑屏25秒)
-# Optimizer: excluded reviewed scope entry at upstream line 8710; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8708; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ E ✅ <<<<<<<<<<<<<<
@@ -8562,17 +8560,17 @@ blued登录后个人界面广告 = type=http-response, pattern=^https?:\/\/socia
 
 # > 飞客茶馆
 # hostname = api.flydigi.com
-# Optimizer: excluded reviewed scope entry at upstream line 8720; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8718; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8722; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8720; see build report.
 
 # > 粉笔
 # hostname = tiku.fenbi.com
-# Optimizer: excluded reviewed scope entry at upstream line 8726; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8724; see build report.
 
 # > 复游会微信小程序
 # hostname = apis.folidaymall.com
-# Optimizer: excluded reviewed scope entry at upstream line 8730; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8728; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ G ✅ <<<<<<<<<<<<<<
@@ -8586,7 +8584,7 @@ blued登录后个人界面广告 = type=http-response, pattern=^https?:\/\/socia
 
 # > 盒马
 # hostname = acs.m.taobao.com, acs-m.freshippo.com
-# Optimizer: excluded reviewed scope entry at upstream line 8744; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8742; see build report.
 
 # > 汇付天下
 # hostname = mcsp.cloudpnr.com, saas-ad.cloudpnr.com
@@ -8601,7 +8599,7 @@ blued登录后个人界面广告 = type=http-response, pattern=^https?:\/\/socia
 # > IT之家
 # hostname = napi.ithome.com
 # 移除 轮播图 置顶文章 信息流广告
-# Optimizer: excluded reviewed scope entry at upstream line 8759; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8757; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ J ✅ <<<<<<<<<<<<<<
@@ -8636,16 +8634,16 @@ blued登录后个人界面广告 = type=http-response, pattern=^https?:\/\/socia
 
 # > 酷我音乐
 # hostname = audiobookpay.kuwo.cn, mgxhtj.kuwo.cn, nmobi.kuwo.cn, searchrecterm.kuwo.cn, musicpay.kuwo.cn, vip1.kuwo.cn
-# Optimizer: excluded reviewed scope entry at upstream line 8794; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8792; see build report.
 
 # 会员
+# Optimizer: excluded reviewed scope entry at upstream line 8795; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8797; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8799; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8801; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 8803; see build report.
 
 # > 夸克
 # hostname = open-cms-api.uc.cn, open-cms-api.quark.cn
@@ -8658,19 +8656,19 @@ blued登录后个人界面广告 = type=http-response, pattern=^https?:\/\/socia
 # > Keep
 # hostname = api.gotokeep.com, kad.gotokeep.com, static1.keepcdn.com
 # 我的页面去推广
-# Optimizer: excluded reviewed scope entry at upstream line 8816; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8814; see build report.
 
 # 应用底部栏净化
-# Optimizer: excluded reviewed scope entry at upstream line 8819; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8817; see build report.
 
 # 发现页处理
-# Optimizer: excluded reviewed scope entry at upstream line 8822; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8820; see build report.
 
 # 课程预览页广告
-# Optimizer: excluded reviewed scope entry at upstream line 8825; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8823; see build report.
 
 # 我的运动页面去除下方推荐
-# Optimizer: excluded reviewed scope entry at upstream line 8828; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8826; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ L ✅ <<<<<<<<<<<<<<
@@ -8678,20 +8676,20 @@ blued登录后个人界面广告 = type=http-response, pattern=^https?:\/\/socia
 # > 旅途随身听
 # hostname = www.1314zhilv.com
 # 首页北京城市导览图片,首页上方轮播图片净化
-# Optimizer: excluded reviewed scope entry at upstream line 8836; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8834; see build report.
 
 # > 罗森点点
 # hostname = plt.yorentown.com, lawsonapi.yorentown.com
-# Optimizer: excluded reviewed scope entry at upstream line 8840; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8838; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8842; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8840; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ M ✅ <<<<<<<<<<<<<<
 
 # > 马蜂窝
 # hostname = mapi.mafengwo.cn
-# Optimizer: excluded reviewed scope entry at upstream line 8849; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8847; see build report.
 
 # > 买单吧
 # hostname = creditcardapp.bankcomm.cn, creditcardapp.bankcomm.com, creditcard.bankcomm.cn, creditcard.bankcomm.com
@@ -8700,36 +8698,36 @@ mdb = type=http-response, pattern=^https?:\/\/creditcardapp\.bankcomm\.(com|cn)\
 # > 脉脉
 # hostname = open.taou.com, h3.open.taou.com
 # 帖子末尾 看过此贴的用户也在看
-# Optimizer: excluded reviewed scope entry at upstream line 8858; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8856; see build report.
 
 # 移除信息流和评论区大块广告 信息流广告focus_feed / 评论区广告gossip_detail_comment / 评论区广告feed_detail_comment?
-# Optimizer: excluded reviewed scope entry at upstream line 8861; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8859; see build report.
 
 # > 芒果TV
 # hostname = *.mgtv.com
 # 我的页面
-# Optimizer: excluded reviewed scope entry at upstream line 8866; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8864; see build report.
 
 # 首页信息流,顶部tab
+# Optimizer: excluded reviewed scope entry at upstream line 8867; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8869; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8871; see build report.
-
 # 底部tab
-# Optimizer: excluded reviewed scope entry at upstream line 8874; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8872; see build report.
 
 # 播放详情页
+# Optimizer: excluded reviewed scope entry at upstream line 8875; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8877; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8879; see build report.
-
 # 搜索框填充词
-# Optimizer: excluded reviewed scope entry at upstream line 8882; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8880; see build report.
 
 # > 美丽修行
 # hostname = api.bevol.com
 # 去除开屏 首页广告 美修盒广告 我的页面广告
-# Optimizer: excluded reviewed scope entry at upstream line 8887; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8885; see build report.
 
 # > 美柚
 # hostname = x.seeyouyima.com, axxd.xmseeyouyima.com, config-service.seeyouyima.com
@@ -8739,7 +8737,7 @@ mdb = type=http-response, pattern=^https?:\/\/creditcardapp\.bankcomm\.(com|cn)\
 
 # > 咪咕视频
 # hostname = ggc.miguvideo.com, public-deliver9.miguvideo.com, display*-sc.miguvideo.com, recommend-dy.miguvideo.com, app-sc.miguvideo.com, common-sc.miguvideo.com, ggx*.miguvideo.com, ggic*.miguvideo.com
-# Optimizer: excluded reviewed scope entry at upstream line 8897; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8895; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ N ✅ <<<<<<<<<<<<<<
@@ -8752,20 +8750,20 @@ mdb = type=http-response, pattern=^https?:\/\/creditcardapp\.bankcomm\.(com|cn)\
 
 # > 朴朴超市
 # hostname = j1.pupuapi.com
+# Optimizer: excluded reviewed scope entry at upstream line 8908; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 8910; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 8912; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 8914; see build report.
-
 # 搜索结果页信息流横幅广告
-# Optimizer: excluded reviewed scope entry at upstream line 8917; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8915; see build report.
 
 # 下单页实惠卡开通推荐
-# Optimizer: excluded reviewed scope entry at upstream line 8920; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8918; see build report.
 
 # 订单列表骑手反馈问题推荐
-# Optimizer: excluded reviewed scope entry at upstream line 8923; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8921; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ Q ✅ <<<<<<<<<<<<<<
@@ -8776,10 +8774,10 @@ mdb = type=http-response, pattern=^https?:\/\/creditcardapp\.bankcomm\.(com|cn)\
 
 # > 前程无忧 51Job
 # hostname = appapi.51job*.com, cupid.51job*.comhostname
-# Optimizer: excluded reviewed scope entry at upstream line 8934; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8932; see build report.
 
 # 我的页净化
-# Optimizer: excluded reviewed scope entry at upstream line 8937; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8935; see build report.
 
 # > 去哒
 # hostname = iqushangwang.8quan.com
@@ -8792,31 +8790,31 @@ mdb = type=http-response, pattern=^https?:\/\/creditcardapp\.bankcomm\.(com|cn)\
 # > 人人视频
 # hostname = api.rr.tv
 # RRTV_level_info
-# Optimizer: excluded reviewed scope entry at upstream line 8950; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8948; see build report.
 
 # RRTV_去除首頁廣告
-# Optimizer: excluded reviewed scope entry at upstream line 8953; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8951; see build report.
 
 # RRTV_去除廣場tab
-# Optimizer: excluded reviewed scope entry at upstream line 8956; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8954; see build report.
 
 # RRTV_去除商城廣告
-# Optimizer: excluded reviewed scope entry at upstream line 8959; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8957; see build report.
 
 # RRTV_Ad_List
-# Optimizer: excluded reviewed scope entry at upstream line 8962; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8960; see build report.
 
 # RRTV_Ad_All
-# Optimizer: excluded reviewed scope entry at upstream line 8965; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8963; see build report.
 
 # RRTV_Get_Drama
-# Optimizer: excluded reviewed scope entry at upstream line 8968; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8966; see build report.
 
 # RRTV_Watch_V4
-# Optimizer: excluded reviewed scope entry at upstream line 8971; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8969; see build report.
 
 # RRTV_User_Info
-# Optimizer: excluded reviewed scope entry at upstream line 8974; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 8972; see build report.
 
 # > Reddit
 # hostname = gql.reddit.com, gql-fed.reddit.com
@@ -8868,9 +8866,11 @@ Smzdm__0c5e6a8163e6 = type=http-response, pattern=^https?:\/\/qianbao\.smzdm\.co
 # > Soul
 # hostname = 47.110.187.87, ssp.soulapp.cn, chat-live.soulapp.cn, api-chat.soulapp.cn, api-account.soulapp.cn, api-global.soulapp.me, api-a.soulapp.cn, api-pay.soulapp.cn, gateway-mobile-gray.soulapp.cn, post.soulapp.cn, api-user.soulapp.cn
 # 替换信息收集
-# Optimizer: excluded reviewed scope entry at upstream line 9020; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9018; see build report.
 
 # 青少年模式弹窗
+# Optimizer: excluded reviewed scope entry at upstream line 9021; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 9023; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 9025; see build report.
@@ -8893,11 +8893,9 @@ Smzdm__0c5e6a8163e6 = type=http-response, pattern=^https?:\/\/qianbao\.smzdm\.co
 
 # Optimizer: excluded reviewed scope entry at upstream line 9043; see build report.
 
-# Optimizer: excluded reviewed scope entry at upstream line 9045; see build report.
-
 # > Spotify
 # hostname = *-spclient.spotify.com, spclient.wg.spotify.com
-# Optimizer: excluded reviewed scope entry at upstream line 9049; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9047; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<
@@ -8914,11 +8912,11 @@ Smzdm__0c5e6a8163e6 = type=http-response, pattern=^https?:\/\/qianbao\.smzdm\.co
 
 # > 途虎养车
 # hostname = mkt-gateway.tuhu.cn, cl-gateway.tuhu.cn, gateway.tuhu.cn
+# Optimizer: excluded reviewed scope entry at upstream line 9064; see build report.
+
 # Optimizer: excluded reviewed scope entry at upstream line 9066; see build report.
 
 # Optimizer: excluded reviewed scope entry at upstream line 9068; see build report.
-
-# Optimizer: excluded reviewed scope entry at upstream line 9070; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ U ✅ <<<<<<<<<<<<<<
@@ -8937,7 +8935,7 @@ vgTime = type=http-response, pattern=^https?:\/\/app02\.vgtime\.com:8080\/vgtime
 # > 网易有道词典
 # hostname = dict.youdao.com, api-overmind.youdao.com, cdke.youdao.com, dictvip-business.youdao.com, dsp-impr2.youdao.com, impservice.dictapp.youdao.com, oral.youdao.com, oimage*.ydstatic.com
 # 首页净化，学习Tab界面净化，首页听读训练净化
-# Optimizer: excluded reviewed scope entry at upstream line 9089; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9087; see build report.
 
 # > 网易云音乐
 # hostname = ipv4.music.163.com, interface.music.163.com, interface3.music.163.com, interface9.music.163.com
@@ -9018,7 +9016,7 @@ UnblockURLinWeChat-解除微信链接限制 = type=http-response, pattern=^https
 
 # > 小芒
 # hostname = mgesq.api.mgtv.com, *.hitv.com
-# Optimizer: excluded reviewed scope entry at upstream line 9176; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9174; see build report.
 
 # > 小米商城
 # hostname = api.m.mi.com
@@ -9026,12 +9024,12 @@ UnblockURLinWeChat-解除微信链接限制 = type=http-response, pattern=^https
 
 # > 小兔充充
 # hostname = ad.xiaotucc.com, mapi.xiaotucc.com
-# Optimizer: excluded reviewed scope entry at upstream line 9184; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9182; see build report.
 
 # > 笑容加
 # hostname = myusmile.online, wemallh5.usmile.com, www.myusmile.online
 # 我的页推广
-# Optimizer: excluded reviewed scope entry at upstream line 9189; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9187; see build report.
 
 
 # >>>>>>>>>>>>>>> ✅ Y ✅ <<<<<<<<<<<<<<
@@ -9058,7 +9056,7 @@ UnblockURLinWeChat-解除微信链接限制 = type=http-response, pattern=^https
 
 # > 悠洗APP
 # hostname = api.ulife.group
-# Optimizer: excluded reviewed scope entry at upstream line 9216; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9214; see build report.
 
 # > YouTube
 # hostname = rr*.googlevideo.com, youtubei.googleapis.com
@@ -9070,7 +9068,7 @@ YouTube响应体 = type=http-response, pattern=^https:\/\/youtubei\.googleapis\.
 
 # > 掌上公交
 # hostname = quanguo.mygolbs.com, wx.mygolbs.com
-# Optimizer: excluded reviewed scope entry at upstream line 9228; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9226; see build report.
 
 # > 招商证券
 # hostname = marketing.cmschina.com
@@ -9109,12 +9107,12 @@ YouTube响应体 = type=http-response, pattern=^https:\/\/youtubei\.googleapis\.
 
 # > 中国国际航空
 # hostname = m.airchina.com.cn
-# Optimizer: excluded reviewed scope entry at upstream line 9267; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9265; see build report.
 
 # > 转转
 # hostname = app.zhuanzhuan.com
 # “我的”页面去除冗余的模块
-# Optimizer: excluded reviewed scope entry at upstream line 9272; see build report.
+# Optimizer: excluded reviewed scope entry at upstream line 9270; see build report.
 
 
 

@@ -2,11 +2,11 @@
   "schema_version": 1,
   "scope": "fmz200-only",
   "static_only": true,
-  "source_sha256": "c0f86fc48a01da7bd1344ab084eeeb47b6067677e75b526ccd460d785c9418c1",
-  "source_commit": "009b501adaebb3428461e91c98a17a556249e076",
-  "module_sha256": "653c69eea34083be7c8a86809e3327648af511413b2d88e74bfdb8b45ad32440",
+  "source_sha256": "84d4911565a832419c63845346fd3256f875ac64f586a199fa671052b2809dcc",
+  "source_commit": "58f6cce6dbd5c5fe50c2998938f9c2ba631a7c18",
+  "module_sha256": "3acf95dd4c25683b291d02575a8480d835a6584fa5898b048ddeaacff4d5720e",
   "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
   "scope_exclusion_count": 768,
-  "policy_sha256": "5cdd1c53586b77209886198417a1d3871ed53db4d5fd1cab7148b1ed0708233b",
-  "modification_date": "2026-11-14"
+  "policy_sha256": "14568957881dbc0258a1e1e3e6b3d6c4ae33dd715418238202d14e50451e4db5",
+  "modification_date": "2026-11-21"
 }

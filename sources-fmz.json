@@ -6,16 +6,16 @@
       "id": "fmz200",
       "format": "surge",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/blockAds.module",
-      "immutable_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/009b501adaebb3428461e91c98a17a556249e076/Surge/module/blockAds.module",
-      "sha256": "c0f86fc48a01da7bd1344ab084eeeb47b6067677e75b526ccd460d785c9418c1",
-      "bytes": 455195,
+      "immutable_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/58f6cce6dbd5c5fe50c2998938f9c2ba631a7c18/Surge/module/blockAds.module",
+      "sha256": "84d4911565a832419c63845346fd3256f875ac64f586a199fa671052b2809dcc",
+      "bytes": 455138,
       "license_review": "GPL-3.0 observed; compatibility pending"
     }
   ],
   "redistribution": {
     "approved": true,
     "scope": "Only the separately licensed fmz200 derivative; no cross-project merge.",
-    "license_url": "https://github.com/fmz200/wool_scripts/blob/009b501adaebb3428461e91c98a17a556249e076/LICENSE"
+    "license_url": "https://github.com/fmz200/wool_scripts/blob/58f6cce6dbd5c5fe50c2998938f9c2ba631a7c18/LICENSE"
   },
   "conversion_policy": {
     "reviewed": true,
