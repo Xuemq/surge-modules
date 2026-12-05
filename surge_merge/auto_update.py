@@ -47,6 +47,21 @@ def require(value, code):
         raise Blocked(code)
 
 
+# Explicit release choice: keep the last reviewed fmz payload instead of
+# ingesting the exact 2026-11-25 update containing the rejected YouTube changes.
+# Other bytes are not covered by this decision, even under the same branch name.
+_FMZ_REVIEWED_HOLD = (
+    "84d4911565a832419c63845346fd3256f875ac64f586a199fa671052b2809dcc",
+    "4e7bc49b3f9b0527632f61a8a3642a2b2f765abf1a2361f222d70e89e934f850",
+)
+
+
+def select_fmz_source(old, observed):
+    if (digest(old), digest(observed)) == _FMZ_REVIEWED_HOLD:
+        return old, True
+    return observed, False
+
+
 def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode()
 
@@ -401,7 +416,10 @@ def prepare(root, folder, base_sha, modification_date=None):
     new = download(UPSTREAM + sha + "/" + SOURCE_PATH)
     license_data = download(UPSTREAM + sha + "/LICENSE")
     day = modification_date or datetime.now(timezone.utc).date().isoformat()
-    files, status = build_release(root, old, new, sha, license_data, day)
+    eligible, held = select_fmz_source(old, new)
+    files, status = build_release(root, old, eligible, sha, license_data, day)
+    if held:
+        status["fmz_source_decision"] = "reviewed_candidate_held"
     if status["status"] == "ready":
         status["package_sha256"] = write_package(folder, files, base_sha)
         verify_package(folder, status["package_sha256"], base_sha)
@@ -447,6 +465,8 @@ def publish(folder, expected_digest, base_sha, token):
 def emit_status(status):
     # All values below are generated codes, counts, fixed paths or validated hashes.
     print(status["status"])
+    if status.get("fmz_source_decision") == "reviewed_candidate_held":
+        print("Exact reviewed fmz candidate held; validated the last published fmz source instead.")
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as handle:

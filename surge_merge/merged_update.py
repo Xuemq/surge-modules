@@ -18,7 +18,7 @@ import urllib.request
 
 from .auto_update import (Blocked, PublicationUncertain, HEX64, REPOSITORY, commit_sha,
     github_json, json_bytes, migrate_policy, raw_records, require,
-    retained_conflict_signatures, validate_delta)
+    retained_conflict_signatures, select_fmz_source, validate_delta)
 from .combined import SOURCE_IDS, build_combined, prepare_modules, source_comment_archive
 from .converter import convert_qx
 from .core import clean_bytes, digest, parse_module
@@ -370,7 +370,10 @@ def prepare(root, folder, base_sha, modification_date=None):
     notices = {p: (first20lines(new['moyu']) if s == 'moyu' else download(upstream_url(s, commits[s], tail)))
         for p, (s, tail, _) in NOTICE_SPECS.items()}
     day = modification_date or datetime.now(timezone.utc).date().isoformat()
+    new["fmz200"], held = select_fmz_source(old["fmz200"], new["fmz200"])
     files, status = build_release(root, old, new, commits, notices, day)
+    if held:
+        status["fmz_source_decision"] = "reviewed_candidate_held"
     if status['status'] == 'ready':
         status['package_sha256'] = write_package(folder, files, base_sha)
         verify_package(folder, status['package_sha256'], base_sha)
@@ -379,6 +382,8 @@ def prepare(root, folder, base_sha, modification_date=None):
 
 def emit_status(status):
     print(status['status'])
+    if status.get('fmz_source_decision') == 'reviewed_candidate_held':
+        print('Exact reviewed fmz candidate held; validated the last published fmz source instead.')
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as handle:
             handle.write('### Reviewed three-source update\n\nStatus: ' + status['status'] + '\n\n')
