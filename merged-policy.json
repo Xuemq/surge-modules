@@ -16896,5 +16896,9 @@
       "reason": "Explicitly confirmed exact HTTPS decryption hosts for existing script bindings on 2026-11-01."
     }
   },
-  "goofish_response_repair": true
+  "goofish_response_repair": true,
+  "app_ad_supplements": [
+    "netease-promotion",
+    "caiyun-ad-api"
+  ]
 }

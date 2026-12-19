@@ -148,6 +148,8 @@ def build_combined(source_bytes, bundle):
     if bundle.get('goofish_response_repair') is True:
         from .goofish import apply_goofish
         text, goofish_audit = apply_goofish(text)
+    from .app_ads import apply_app_ads
+    text, app_ads_audit = apply_app_ads(text, bundle.get('app_ad_supplements'))
     final = parse_module(text.encode(), 'merged-repaired-release')
     final_ids = {e.id for e in final.entries}
     compact_stages = {
@@ -173,6 +175,8 @@ def build_combined(source_bytes, bundle):
             'Finite regex examples are not an exhaustive overlap/equivalence proof.',
             'Remote script/resource contents are not executed or vendored and can change independently.',
             'This technical build report does not grant rights or resolve upstream license/notice interpretation.']}
+    if app_ads_audit is not None:
+        report['app_ad_supplements'] = app_ads_audit
     return text, report
 
 

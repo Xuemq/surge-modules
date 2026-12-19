@@ -7,25 +7,25 @@
     "blackmatrix7": "66a8282facc2c339363bdf924b0a65eeaf11b57acf4b5839538044303a2d388d",
     "moyu": "9a3443554fe38d94c1b65d648c89f408c87574c674d4a7f4550c758d5d75639b"
   },
-  "policy_sha256": "ae1f71b70a1da19168008f737e4e862a021b2382cd64caf9648a983490c3b2dc",
+  "policy_sha256": "f2d625951072b3473595032dd4700115c188e7ca6abdf761dabe099d77348b18",
   "reviewed_assembly_sha256": "62087d5c18322671f00341c016eaf3d52f7488514a89cad0eab1b0b911fc22f9",
-  "output_sha256": "0f47c806d63f36dba697bff36a914c5cdb95cafa7af8463b3ecc8420cebd1116",
-  "bytes": 339139,
-  "active_entries_sha256": "70f6aa1013f689e7b0954b55380f0b01f23a84912783838f52489a63e3396973",
+  "output_sha256": "67aefe2cac41e6b46347c5e0c55406eb141292695c70d98b606fc4c86cbe42be",
+  "bytes": 339406,
+  "active_entries_sha256": "5b0dfa2b59962bfdd043d8eba37258b67995399a9bcf5e309d05ae83fc92cc54",
   "counts": {
     "General": 1,
     "Rule": 2044,
     "Header Rewrite": 1,
     "URL Rewrite": 689,
     "Body Rewrite": 82,
-    "Map Local": 878,
+    "Map Local": 880,
     "Script": 162,
     "MITM": 1
   },
   "reviewed_base_assembly_entries": 3680,
   "base_entries_preserved": 3256,
   "baseline_mitm_hosts_preserved": 939,
-  "final_mitm_hosts": 1492,
+  "final_mitm_hosts": 1493,
   "native_adapters_preserved": 2,
   "finite_overlap_review": {
     "witness_pairs_checked": 127,
@@ -16350,5 +16350,15 @@
     "Finite regex examples are not an exhaustive overlap/equivalence proof.",
     "Remote script/resource contents are not executed or vendored and can change independently.",
     "This technical build report does not grant rights or resolve upstream license/notice interpretation."
-  ]
+  ],
+  "app_ad_supplements": {
+    "selected": [
+      "netease-promotion",
+      "caiyun-ad-api"
+    ],
+    "added_hosts": [
+      "ad.cyapi.cn"
+    ],
+    "static_only": true
+  }
 }
