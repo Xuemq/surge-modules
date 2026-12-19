@@ -4,9 +4,9 @@
 上游作者：fmz200（奶思）及原文件中注明的贡献者；模块内保留原作者信息。
 上游固定版本：https://raw.githubusercontent.com/fmz200/wool_scripts/58f6cce6dbd5c5fe50c2998938f9c2ba631a7c18/Surge/module/blockAds.module
 原文件 SHA-256：84d4911565a832419c63845346fd3256f875ac64f586a199fa671052b2809dcc
-本次修改日期：2026-11-21
+本次修改日期：2026-12-19
 修改者：Xuemq（通过本仓库原创优化工具）
-模块 SHA-256：3acf95dd4c25683b291d02575a8480d835a6584fa5898b048ddeaacff4d5720e
+模块 SHA-256：5fede58964a3a66950f776216345f503345e0792bfeea276ef15ca45f57d8f0f
 
 许可：沿用上游 GNU GPL v3；完整许可见 licenses/fmz200-GPL-3.0.txt。
 修改：安全完全重复项去重 166 条；重复脚本标签确定性改名 49 项；具名 JSON 参数修复 5 行；JSON 等值 base64 修复 5 行；恢复有证据的缺失参数默认值；保留原有不同操作与顺序。

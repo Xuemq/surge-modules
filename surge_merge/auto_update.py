@@ -56,8 +56,17 @@ _FMZ_REVIEWED_HOLD = (
 )
 
 
+# The exact Dec 18 fmz payload still bundles rejected YouTube scope changes
+# and replaces an already-excluded Pupu script rule. Keep the reviewed source
+# rather than migrate a stale exclusion onto different request handling.
+_FMZ_DEC18_HOLD = (
+    _FMZ_REVIEWED_HOLD[0],
+    "54b09b381b52f10cb7aeee80657068bcbf1733699ee27cc3792ef5fe17f8f9b8",
+)
+
+
 def select_fmz_source(old, observed):
-    if (digest(old), digest(observed)) == _FMZ_REVIEWED_HOLD:
+    if (digest(old), digest(observed)) in (_FMZ_REVIEWED_HOLD, _FMZ_DEC18_HOLD):
         return old, True
     return observed, False
 

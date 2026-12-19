@@ -15,3 +15,11 @@ class ReviewedFmzHoldTests(unittest.TestCase):
             self.assertEqual(select_fmz_source(old, held+b"\n"), (held+b"\n", False))
             self.assertEqual(select_fmz_source(old+b"\n", held), (held, False))
             self.assertEqual(select_fmz_source(old, old), (old, False))
+
+    def test_second_hold_keeps_exact_baseline_and_candidate_binding(self):
+        old, held = b"published", b"independently reviewed newer candidate"
+        sha = lambda value: hashlib.sha256(value).hexdigest()
+        with patch("surge_merge.auto_update._FMZ_DEC18_HOLD", (sha(old), sha(held))):
+            self.assertEqual(select_fmz_source(old, held), (old, True))
+            self.assertEqual(select_fmz_source(old, held + b"?"), (held + b"?", False))
+            self.assertEqual(select_fmz_source(old + b"?", held), (held, False))

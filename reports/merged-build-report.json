@@ -7,23 +7,23 @@
     "blackmatrix7": "66a8282facc2c339363bdf924b0a65eeaf11b57acf4b5839538044303a2d388d",
     "moyu": "9a3443554fe38d94c1b65d648c89f408c87574c674d4a7f4550c758d5d75639b"
   },
-  "policy_sha256": "f2d625951072b3473595032dd4700115c188e7ca6abdf761dabe099d77348b18",
+  "policy_sha256": "d3ddf3711b0dd1df973d86a0830cba0cdb808854de39557d56a6dc1fc1061eb9",
   "reviewed_assembly_sha256": "62087d5c18322671f00341c016eaf3d52f7488514a89cad0eab1b0b911fc22f9",
-  "output_sha256": "67aefe2cac41e6b46347c5e0c55406eb141292695c70d98b606fc4c86cbe42be",
-  "bytes": 339406,
-  "active_entries_sha256": "5b0dfa2b59962bfdd043d8eba37258b67995399a9bcf5e309d05ae83fc92cc54",
+  "output_sha256": "2cfe467cccd95ce3ed95acdcd3c70602afd62fde1a4a6074f08808a21630a70c",
+  "bytes": 337210,
+  "active_entries_sha256": "93090305a5c4a8b19de02bec3f78dbdfedf10910722059d2687c0ac4b5285d3b",
   "counts": {
     "General": 1,
     "Rule": 2044,
     "Header Rewrite": 1,
     "URL Rewrite": 689,
     "Body Rewrite": 82,
-    "Map Local": 880,
-    "Script": 162,
+    "Map Local": 879,
+    "Script": 156,
     "MITM": 1
   },
   "reviewed_base_assembly_entries": 3680,
-  "base_entries_preserved": 3256,
+  "base_entries_preserved": 3249,
   "baseline_mitm_hosts_preserved": 939,
   "final_mitm_hosts": 1493,
   "native_adapters_preserved": 2,
@@ -16327,6 +16327,62 @@
         "witnesses": [
           "dc6f0ac29d9cf6a322c3a91c1feedddef80d83d8bcddd61bc1a717a3a59e3c79"
         ]
+      },
+      {
+        "entry_id": "1dd96fa0eeb144f81b58d40d51879b740088e774ef878b1e6f75d56f2d0b7690",
+        "result_entry_id": null,
+        "kind": "exact-fix",
+        "reason": "Remove the exact response handler with an unavailable upstream resource; preserve unrelated app rules.",
+        "evidence": "2026-12-12 direct uncached upstream raw GET returned HTTP 404; no unreviewed replacement adopted.",
+        "witnesses": []
+      },
+      {
+        "entry_id": "214f2acd2ac998afdac6e2d7aa298c2a8bf0ec161d7d6d9ebc01ba889b35aaa1",
+        "result_entry_id": null,
+        "kind": "exact-fix",
+        "reason": "Remove the exact response handler with an unavailable upstream resource; preserve unrelated app rules.",
+        "evidence": "2026-12-12 direct uncached upstream raw GET returned HTTP 404; no unreviewed replacement adopted.",
+        "witnesses": []
+      },
+      {
+        "entry_id": "eeffa6a39cd70366fed84a1ea2fbb41c61390b044aee4a0bdd8584749fb13caf",
+        "result_entry_id": null,
+        "kind": "exact-fix",
+        "reason": "Remove the exact response handler with an unavailable upstream resource; preserve unrelated app rules.",
+        "evidence": "2026-12-12 direct uncached upstream raw GET returned HTTP 404; no unreviewed replacement adopted.",
+        "witnesses": []
+      },
+      {
+        "entry_id": "0fee849dd2cb12d7d35e4643a64ef913a45e616ee48f08defc8ea7e7c8744dfb",
+        "result_entry_id": null,
+        "kind": "exact-fix",
+        "reason": "Remove the exact response handler with an unavailable upstream resource; preserve unrelated app rules.",
+        "evidence": "2026-12-12 direct uncached upstream raw GET returned HTTP 404; no unreviewed replacement adopted.",
+        "witnesses": []
+      },
+      {
+        "entry_id": "de8051d2bb4ce0eca302737719dac6864f508cdf3a9d1a44191c7ea2e08878ed",
+        "result_entry_id": null,
+        "kind": "exact-fix",
+        "reason": "Remove the exact response handler with an unavailable upstream resource; preserve unrelated app rules.",
+        "evidence": "2026-12-12 direct uncached upstream raw GET returned HTTP 404; no unreviewed replacement adopted.",
+        "witnesses": []
+      },
+      {
+        "entry_id": "88074810e223853b847b166a1215246231f9320ce5eeef531385f972ca37187c",
+        "result_entry_id": null,
+        "kind": "exact-fix",
+        "reason": "Remove the exact response handler with an unavailable upstream resource; preserve unrelated app rules.",
+        "evidence": "2026-12-12 direct uncached upstream raw GET returned HTTP 404; no unreviewed replacement adopted.",
+        "witnesses": []
+      },
+      {
+        "entry_id": "93c2a0b631a05e264aed271408b62b987d4eab9c4d17b19a8a15c5c7ae81f8c9",
+        "result_entry_id": null,
+        "kind": "exact-fix",
+        "reason": "Remove the exact response handler with an unavailable upstream resource; preserve unrelated app rules.",
+        "evidence": "2026-12-12 direct uncached upstream raw GET returned HTTP 404; no unreviewed replacement adopted.",
+        "witnesses": []
       }
     ],
     "added_hosts": [
@@ -16344,7 +16400,7 @@
     "new_mitm_hosts": [],
     "static_only": true
   },
-  "base_entries_byte_preserved": 3256,
+  "base_entries_byte_preserved": 3249,
   "limitations": [
     "Not tested in Surge or the affected apps.",
     "Finite regex examples are not an exhaustive overlap/equivalence proof.",

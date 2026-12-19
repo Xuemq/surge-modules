@@ -7,8 +7,8 @@
     "blackmatrix7": "66a8282facc2c339363bdf924b0a65eeaf11b57acf4b5839538044303a2d388d",
     "moyu": "9a3443554fe38d94c1b65d648c89f408c87574c674d4a7f4550c758d5d75639b"
   },
-  "module_sha256": "67aefe2cac41e6b46347c5e0c55406eb141292695c70d98b606fc4c86cbe42be",
-  "policy_sha256": "93873ccb82649150a029bf7c03d35c3539bf4d8e3d9868cf4cab3f5800889987",
+  "module_sha256": "2cfe467cccd95ce3ed95acdcd3c70602afd62fde1a4a6074f08808a21630a70c",
+  "policy_sha256": "080c0078781590c286204f8efa4c44bdeee3300d2e75a698fc01a0f5c2773464",
   "support_sha256": {
     "licenses/fmz200-GPL-3.0.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
     "licenses/blackmatrix7-GPL-2.0.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
@@ -24,5 +24,5 @@
   "conversion_exclusion_count": 1,
   "conflict_decision_count": 374,
   "overlap_witness_count": 127,
-  "modification_date": "2026-11-21"
+  "modification_date": "2026-12-19"
 }
