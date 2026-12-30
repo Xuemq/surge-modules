@@ -1,6 +1,11 @@
 name: Check current app module public sources
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/current-apps-source-audit.yml"
+      - "tools/current_apps/**"
   schedule:
     - cron: '20 7 * * 6'
 permissions:
