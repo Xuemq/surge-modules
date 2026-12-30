@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "mode": "reference-only",
+  "sources": [
+    {
+      "id": "taobao",
+      "url": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+      "source_page": "https://github.com/xingjiu29/Taobao/blob/main/Taobao.sgmodule",
+      "sha256": "a944825266aea8bf60e36dcb121d8d5f62442401ee0a65b896d354129b195f24",
+      "blob_sha": "df352bfb7af4a84224d8fca2025c81fa00f64c33",
+      "redistribution_status": "unverified",
+      "license_review": "No redistribution license located in repository root"
+    },
+    {
+      "id": "youku",
+      "url": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.sgmodule",
+      "source_page": "https://github.com/xingjiu29/Youku/blob/main/Youku.sgmodule",
+      "sha256": "2195eb8d26f0c9b28c95b476763c06c78a432bf96ff80aae170134e1694b5235",
+      "blob_sha": "3d0476fe915ac84c72a2812f76ba9ff0315d1a4e",
+      "redistribution_status": "unverified",
+      "license_review": "No redistribution license located in repository root"
+    },
+    {
+      "id": "zhihu",
+      "url": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.sgmodule",
+      "source_page": "https://github.com/xingjiu29/Zhihu/blob/main/Zhihu.sgmodule",
+      "sha256": "ae7845b0ba35f603acbe11665f23ff9b0a7fb6dcda765afaf68341cba4aa1ab0",
+      "blob_sha": "c8097359b9c340855e5b5be4900a0fe0843f2a5c",
+      "redistribution_status": "unverified",
+      "license_review": "No redistribution license located in repository root"
+    },
+    {
+      "id": "huazhu",
+      "url": "https://raw.githubusercontent.com/xingjiu29/H-Would-Group/main/H%20Would%20Group.sgmodule",
+      "source_page": "https://github.com/xingjiu29/H-Would-Group/blob/main/H%20Would%20Group.sgmodule",
+      "sha256": "2fb7e538862399133eb51a30692960ddd9f47c30fd23945496d0292c5055bd34",
+      "blob_sha": "658aa0b99077d6a73c47a66481a750704199c43d",
+      "redistribution_status": "unverified",
+      "license_review": "No redistribution license located in repository root"
+    },
+    {
+      "id": "fanqie",
+      "url": "https://raw.githubusercontent.com/zhiaon/Modules/main/fanqie.sgmodule",
+      "source_page": "https://github.com/zhiaon/Modules/blob/main/fanqie.sgmodule",
+      "sha256": "d035a7317281ce634ba0378e1d34be9082f81e4861fa029ae34b44b77a2907ac",
+      "blob_sha": "0d734f5ada2dbda275d753a1e42aef7754f06b4c",
+      "redistribution_status": "unverified",
+      "license_review": "README states personal learning/research scope; third-party rights retained, no explicit redistribution license located"
+    },
+    {
+      "id": "hongguo",
+      "url": "https://raw.githubusercontent.com/zhiaon/Modules/main/hongguo.sgmodule",
+      "source_page": "https://github.com/zhiaon/Modules/blob/main/hongguo.sgmodule",
+      "sha256": "a29f6172a893380215080de1ea69b84d4d2a96c31b007a577c6ebaeb54f0873d",
+      "blob_sha": "7a6a4f5a8ac8019563d6d66440c0df9d2fda8d23",
+      "redistribution_status": "unverified",
+      "license_review": "README states personal learning/research scope; third-party rights retained, no explicit redistribution license located"
+    },
+    {
+      "id": "jd",
+      "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+      "source_page": "https://github.com/Hey-sayiwanna/Surge-Modules/blob/main/JDPure.sgmodule",
+      "sha256": "7dbdc065ad2e6f4da9384f149e0da085019a4aab1117d13a8bf3446c9d2eefc7",
+      "blob_sha": "118401eb5dd827b881a7533eb5e320131b0f4a77",
+      "redistribution_status": "explicitly_restricted",
+      "license_review": "Author README prohibits redistribution/repackaging; link only"
+    },
+    {
+      "id": "pinduoduo",
+      "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/PDDPure.sgmodule",
+      "source_page": "https://github.com/Hey-sayiwanna/Surge-Modules/blob/main/PDDPure.sgmodule",
+      "sha256": "0c9103dbe8617707a001ce656eae1a6e38d634340e85ad7aa3b351b87754387e",
+      "blob_sha": "e8da2c7b7d29e750c4dbe8d7679e9466e8e39510",
+      "redistribution_status": "explicitly_restricted",
+      "license_review": "Author README prohibits redistribution/repackaging; link only"
+    }
+  ]
+}

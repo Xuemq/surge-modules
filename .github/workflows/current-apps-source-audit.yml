@@ -1,0 +1,23 @@
+name: Check current app module public sources
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 7 * * 6'
+permissions:
+  contents: read
+concurrency:
+  group: current-apps-source-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'Xuemq/surge-modules' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Test reference-only source checker
+        run: env -u GITHUB_STEP_SUMMARY -u GITHUB_OUTPUT python3 tools/current_apps/test_audit.py -v
+      - name: Verify public source baselines without redistributing module contents
+        run: python3 tools/current_apps/audit.py --summary "$GITHUB_STEP_SUMMARY"
